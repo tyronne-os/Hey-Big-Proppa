@@ -13,7 +13,8 @@ Writes lake/gold/nhl/ (CSV, committed):
 
 Notes
   * ESPN's boxscore labels "S" = shots on goal; its "SOG" column is shootout goals, so it is stored as shootout_goals.
-  * ESPN carries lines and where they opened, not prices, for player props. Prices are blank unless the API gives them.
+  * Player-prop prices are REAL DraftKings American odds from ESPN's propBets odds.american (price = current, open_price = opening).
+    Shots totals come as two unlabeled items; side over/under is set by matching the milestone price (O 2.5 == 3+).
   * Rows are only written for games ESPN lists as final (player rows) or listed at all (games and props).
 """
 from __future__ import annotations
@@ -131,13 +132,40 @@ def prop_rows(event_id: str, names: dict[str, tuple[str, str]]) -> list[dict]:
             aid = i["athlete"]["$ref"].split("/athletes/")[1].split("?")[0]
             nm, tm = names.get(aid, ("", ""))
             cur, opn = i.get("current", {}).get("target", {}), i.get("open", {}).get("target", {})
+            am = ((i.get("odds") or {}).get("american") or {})
             out.append({"game_id": event_id, "athlete_id": aid, "name": nm, "team": tm, "market": kind,
                         "line": cur.get("value", ""), "line_display": cur.get("displayValue", ""), "open_line": opn.get("value", ""),
+                        "price": am.get("value", ""), "open_price": am.get("open", ""), "side": "yes" if kind == "anytime_goal" else ("over" if kind == "sog_milestone" else ""),
                         "updated": i.get("lastUpdated", "")})
         if page >= int(d.get("pageCount", 1)):
             break
         page += 1
+    label_sides(out)
     return out
+
+
+def _num(p):
+    try: return int(str(p).replace("+", ""))
+    except ValueError: return None
+
+
+def label_sides(rows: list[dict]):
+    """ESPN lists the shots-on-goal total as two unlabeled items (over and under). The over is the one priced like the
+    matching milestone (O 2.5 == 3+); the other is the under."""
+    import math
+    ms = {(r["athlete_id"], float(r["line"])): _num(r["price"]) for r in rows if r["market"] == "sog_milestone" and r["line"] != "" and _num(r["price"]) is not None}
+    pairs: dict = {}
+    for r in rows:
+        if r["market"] == "sog_line": pairs.setdefault(r["athlete_id"], []).append(r)
+    imp = lambda o: 100 / (o + 100) if o > 0 else -o / (-o + 100)
+    for aid, rs in pairs.items():
+        if len(rs) != 2 or any(_num(r["price"]) is None or r["line"] == "" for r in rs): continue
+        ref = ms.get((aid, float(math.ceil(float(rs[0]["line"])))))
+        if ref is None:   # no milestone: the over on a shots line is usually the higher-implied side only by chance, so leave unlabeled
+            continue
+        a, b = rs
+        over = a if abs(imp(_num(a["price"])) - imp(ref)) <= abs(imp(_num(b["price"])) - imp(ref)) else b
+        for r in rs: r["side"] = "over" if r is over else "under"
 
 
 def write(path: Path, rows: list[dict], cols: list[str]):
@@ -193,7 +221,7 @@ def main():
              "ml_book", "away_ml", "home_ml", "puck_line_home", "total"]
     pcols = ["game_id", "date_utc", "team", "opp", "home", "athlete_id", "name", "pos", "toi_min", "pp_toi_min", "goals", "assists", "shots_on_goal",
              "shots_missed", "blocked_shots", "hits", "takeaways", "giveaways", "pim", "plus_minus", "shootout_goals"]
-    lcols = ["game_id", "athlete_id", "name", "team", "market", "line", "line_display", "open_line", "updated"]
+    lcols = ["game_id", "athlete_id", "name", "team", "market", "line", "line_display", "open_line", "price", "open_price", "side", "updated"]
     write(OUT / "games.csv", games, gcols)
     write(OUT / "player_games.csv", players, pcols)
     write(OUT / "props_lines.csv", props, lcols)

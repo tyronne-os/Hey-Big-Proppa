@@ -80,7 +80,7 @@ def main(date):
     opp = {}; tmap = {}
     for x in games: opp[x["home"]] = (x["away"], x["ag"]); opp[x["away"]] = (x["home"], x["hg"]); tmap[x["home"]] = tmap[x["away"]] = x["time"]
     out = [f"# NHL DAILY DEEP DIVE, {datetime.strptime(date, '%Y%m%d').strftime('%a %b %d, %Y')}", "",
-           "Format is fixed (CLAUDE.md mandate). (#n) = team's league rank by points % (win % breaks ties). Times are Central. Prices on win-by-two are real DraftKings numbers via ESPN. ESPN has no price for shots props. * = goalie expected, not confirmed.", ""]
+           "Format is fixed (CLAUDE.md mandate). (#n) = team's league rank by points % (win % breaks ties). Times are Central. All prices are real DraftKings American odds via ESPN (win-by-two from the game odds, shots from ESPN's prop feed). * = goalie expected, not confirmed.", ""]
     # ---------------- A: win by two
     A = []
     for x in games:
@@ -116,6 +116,16 @@ def main(date):
     S["rk_sog"] = S.groupby("team").sog.rank(ascending=False, method="first"); S["rk_pts"] = S.groupby("team").ppg.rank(ascending=False, method="first")
     gid = {x["home"]: x["id"] for x in games}; gid.update({x["away"]: x["id"] for x in games})
     lines = pr[pr.market == "sog_line"].drop_duplicates(["game_id", "athlete_id"])
+    def prop_price(gid_, aid, line, k):
+        """Real DraftKings price from ESPN propBets: the shots-total OVER for O x.5 legs, the k+ milestone otherwise."""
+        if "price" not in pr.columns: return None
+        q = pr[(pr.game_id == gid_) & (pr.athlete_id == aid)]
+        if line < 3.5 and "side" in pr.columns:
+            o = q[(q.market == "sog_line") & (q.side == "over")]
+            if len(o) and o.price.iloc[0] == o.price.iloc[0]: return int(str(o.price.iloc[0]).replace("+", ""))
+        m = q[(q.market == "sog_milestone") & (q.line == k)]
+        if len(m) and m.price.iloc[0] == m.price.iloc[0]: return int(str(m.price.iloc[0]).replace("+", ""))
+        return None
     def shots_rows(cands):
         res = []
         for _, p in cands.iterrows():
@@ -124,12 +134,14 @@ def main(date):
             if ln.empty: continue
             line = float(ln.line.iloc[0]); k = int(math.ceil(line)) if line < 3.5 else int(math.floor(line))
             lab = f"O {line:g}" if line < 3.5 else f"{k}+ SOG"
+            px = prop_price(gid[tm], p.athlete_id, line, k)
+            if px is not None: lab += f" ({fmt_price(px)})"
             x = pg[pg.athlete_id == p.athlete_id].sort_values("date_utc"); l = x.tail(10); cnt = [int(v) for v in l.shots_on_goal]
             l10 = sum(c >= k for c in cnt); se = (x.shots_on_goal >= k).mean()
             mu = (.5 * x.shots_on_goal.mean() + .5 * np.mean(cnt)) * ((sa[o] / lgsf) * .6 + .4); po = sb.pois_ge(mu, k)
             gw, _ = goalie_weak(og); base = max(.5, min(.99, .30 * l10 / 10 + .20 * se + .15 * po + .35 * min(.99, se * (1 + .30 * (gw - .5))))) * 100
             add, btxt = bonuses(R, tm, o); sc = min(100, base + add); vd = verdict(sc, l10, 6, 5)
-            res.append(dict(_s=sc, _vd=vd, _n=p["name"], _l10=l10, _avg=float(np.mean(cnt)), Player=p["name"], Game=f"{nm(tm)} vs {nm(o)}, {tmap[tm]}", **{"Opp goalie (SV%)": goalie_txt(og)}, Take=f"**{vd}** {lab}", **{"Last 10": f"{l10} of 10", "Last 10 shot count": ", ".join(map(str, cnt)),
+            res.append(dict(_px=px, _s=sc, _vd=vd, _n=p["name"], _l10=l10, _avg=float(np.mean(cnt)), Player=p["name"], Game=f"{nm(tm)} vs {nm(o)}, {tmap[tm]}", **{"Opp goalie (SV%)": goalie_txt(og)}, Take=f"**{vd}** {lab}", **{"Last 10": f"{l10} of 10", "Last 10 shot count": ", ".join(map(str, cnt)),
                        "Last 10 AVG": f"{np.mean(cnt):.1f}", "Bonuses": btxt, "PREDICTIVE PROBABILITY": f"{round(sc)}%"}))
         # MANDATE: best last-10 hit count first; tiebreak last-10 AVG, then score
         return sorted(res, key=lambda r: (-r["_l10"], -r["_avg"], -r["_s"]))
@@ -139,19 +151,25 @@ def main(date):
     B = shots_rows(S[S.team.isin(topteams) & (S.rk_sog <= 2)])
     out += ["## B. SHOTS ON GOAL, top-2-in-division teams facing a weak goalie (shrunk SV% under .900), their top 2 shooters, ranked by last 10 (tiebreak: last-10 AVG, then score)", "",
             f"Teams: {', '.join(sorted(topteams)) or 'none'}", "", md(B, scol) if B else "No qualifying players.", ""]
-    tk = [r["Player"] + " " + r["Take"].replace("**TAKE** ", "") for r in B if r["_vd"] == "TAKE"]
-    out += [f"**SHOTS TICKET B ({len(tk)} legs):** " + ("; ".join(tk) if tk else "NO TAKE LEGS. PASS."), ""]
+    def ticket(rows_, title):
+        tk = [r for r in rows_ if r["_vd"] == "TAKE"]
+        if not tk: return [f"**{title}:** NO TAKE LEGS. PASS.", ""]
+        legs = "; ".join(r["Player"] + " " + r["Take"].replace("**TAKE** ", "") for r in tk)
+        if all(r["_px"] is not None for r in tk):
+            d = float(np.prod([1 + amer_prof(r["_px"]) for r in tk])); tot = f"+{round((d - 1) * 100):,}" if d >= 2 else f"{round(-100 / (d - 1))}"
+            return [f"**{title} ({len(tk)} legs):** {legs} -> total odds **{tot}**, $10 pays **${10 * d:,.2f}** (legs from the same game are repriced by DraftKings as a Same Game Parlay).", ""]
+        return [f"**{title} ({len(tk)} legs):** {legs} (a leg has no posted price; check DraftKings).", ""]
+    out += ticket(B, "SHOTS TICKET B")
     # C: Beast Jr
     C = shots_rows(S[S.team.isin(opp.keys()) & (S.rk_pts == 2)])[:10]
     out += ["## C. BEAST JR, the #2 scorer (points per game) on each team, top 10 by last 10 (tiebreak: last-10 AVG, then score)", "", md(C, scol), ""]
-    tk = [r["Player"] + " " + r["Take"].replace("**TAKE** ", "") for r in C if r["_vd"] == "TAKE"]
-    out += [f"**BEAST JR TICKET ({len(tk)} legs):** " + ("; ".join(tk) if tk else "NO TAKE LEGS. PASS."), ""]
+    out += ticket(C, "BEAST JR TICKET")
     out += ["## RULES AND HONESTY NOTE (printed every day)", "",
             "- TAKE = score 68+ and the last-10 hit count at the bar (win-by-two 5+, shots 6+). LEAN = score 60-67 and last-10 at 4+ (win-by-two) or 5+ (shots). Everything else PASS.",
             "- Score 50-100, capped at 100. Shots base: 30% last-10 rate, 20% season rate, 15% projected-shots Poisson, 35% goalie-weighted season rate. Win-by-two base: 50 + 50 x (30% last-10 win-by-2 rate, 20% season win-by-2 rate, 25% market-only chance, 25% opposing-goalie weakness).",
             "- Bonuses, +7 each: division leader; opposing team has a losing record (wins fewer than losses incl. OT/SO); division leader that is also top 3% in win% (1 of 32 teams). Last 10 AVG is the plain mean, no adjustment.",
-            "- Shots lines at 3.5 or higher are stepped down one to the milestone market (3.5 -> 3+ SOG). Milestone and prop prices are NOT available from ESPN: check the price before betting.",
-            "- Backtest on this season: goalie strength and team win% did NOT move shot-over rates (goalie corr -0.002), and my shots model had no out-of-sample edge. For win-by-two, the opponent-losing bonus did nothing (the market already prices it); the division-leader bonus showed a small lift (43.5% vs market 34.6%, 85 games, not yet reliable). The score ranks consistency; it is NOT a verified probability.", ""]
+            "- Shots lines at 3.5 or higher are stepped down one to the milestone market (3.5 -> 3+ SOG). Shots prices are real DraftKings odds from ESPN's prop feed: the over price for O x.5 legs, the milestone price for 3+ legs. Prices move; confirm on DraftKings before betting.",
+            "- Backtest on this season: goalie strength and team win% did NOT move shot-over rates (goalie corr -0.002), and my shots model had no out-of-sample edge. For win-by-two, the opponent-losing bonus did nothing (the market already prices it); the division-leader bonus showed a small lift (43.5% vs market 34.6%, 85 games, not yet reliable). With REAL DraftKings prices on past games: shots overs returned about -10% at every line (1.5, 2.5, 3.5), overs on players who hit 7+ of their last 10 returned about -11%, and unders about -4%. The score ranks consistency; it is NOT a verified probability.", ""]
     text = "\n".join(out)
     d = datetime.strptime(date, "%Y%m%d").strftime("%Y-%m-%d"); (ROOT / "docs" / "boards").mkdir(parents=True, exist_ok=True)
     (ROOT / "docs" / "boards" / f"NHL-{d}.md").write_text(text); print(text)
