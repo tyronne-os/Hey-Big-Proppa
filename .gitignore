@@ -9,6 +9,8 @@ lake/gold/*
 !lake/*/.gitkeep
 !lake/gold/nfl/
 !lake/gold/nfl/*.csv
+!lake/gold/nhl/
+!lake/gold/nhl/*.csv
 lake/gold/nfl/player_photos/*.png
 __pycache__/
 .venv/
