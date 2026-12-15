@@ -32,3 +32,8 @@
 - Sections, always in this order: A win-by-two board (every game; Last 10 win-by-2 count, Last 10 margins, Last 10 AVG margin, Win % with record, Bonuses, PREDICTIVE PROBABILITY last) + the $10 parlay of TAKE legs at real prices; B shots for top-2-in-division teams facing a weak goalie; C Beast Jr (#2 scorer per team); rules and honesty note.
 - Any change to the format, thresholds or bonuses is made in `scripts/nhl_daily_board.py` only when the user asks, and this file is updated in the same commit.
 - This supersedes the earlier shots-board mandate above (same rules, now enforced by the script). Win-by-two uses the same three +7 bonuses.
+
+## MANDATE (ZERO DEVIATION): win-by-two sort order, league rank, Central time (set 2026-12-15)
+- Section A is ALWAYS sorted by "Last 10 (win by 2+)" count, highest first; ties broken by Last 10 AVG margin, highest first. Not by score, not by price.
+- Every team name carries its league rank in parentheses, e.g. `NJ (#2)`: rank by points % across all 32 teams, win % breaking ties. Every game shows its start time in Central Time (e.g. `6:00 PM CT`).
+- These are the ONLY additions to the format. Nothing else changes unless the user asks. Enforced in `scripts/nhl_daily_board.py`.

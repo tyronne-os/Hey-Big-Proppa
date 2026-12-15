@@ -47,6 +47,8 @@ def bonuses(R, tm, op):
 def main(date):
     g = pd.read_csv(L / "games.csv"); pg = pd.read_csv(L / "player_games.csv"); pr = pd.read_csv(L / "props_lines.csv")
     R = sb.records(g); f = g[g.status == "STATUS_FINAL"].sort_values("date_utc")
+    RK = R.sort_values(["ptspct", "winpct"], ascending=False).index.tolist(); rk = {t: i + 1 for i, t in enumerate(RK)}
+    nm = lambda t: f"{t} (#{rk[t]})"
     rows = []
     for _, r in f.iterrows():
         for t, o, gf, ga in ((r.away, r.home, r.away_score, r.home_score), (r.home, r.away, r.home_score, r.away_score)): rows.append((t, r.date_utc, gf - ga))
@@ -73,12 +75,12 @@ def main(date):
             if pb: gl = {**goalie(pb["playerId"]), "name": pb["athlete"]["displayName"], "status": pb["status"]["name"]}
             info[k] = (t["team"]["abbreviation"], gl)
         d = nd.get(f"https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event={ev['id']}")["pickcenter"][0]
-        games.append(dict(id=int(ev["id"]), home=info["home"][0], away=info["away"][0], hg=info["home"][1], ag=info["away"][1], spread=d["spread"],
+        games.append(dict(time=datetime.strptime(ev["date"], "%Y-%m-%dT%H:%MZ").replace(tzinfo=ZoneInfo("UTC")).astimezone(ZoneInfo("America/Chicago")).strftime("%-I:%M %p CT"), id=int(ev["id"]), home=info["home"][0], away=info["away"][0], hg=info["home"][1], ag=info["away"][1], spread=d["spread"],
                           hpl=d["homeTeamOdds"].get("spreadOdds"), apl=d["awayTeamOdds"].get("spreadOdds"), hml=d["homeTeamOdds"]["moneyLine"], aml=d["awayTeamOdds"]["moneyLine"], total=d["overUnder"]))
-    opp = {}
-    for x in games: opp[x["home"]] = (x["away"], x["ag"]); opp[x["away"]] = (x["home"], x["hg"])
+    opp = {}; tmap = {}
+    for x in games: opp[x["home"]] = (x["away"], x["ag"]); opp[x["away"]] = (x["home"], x["hg"]); tmap[x["home"]] = tmap[x["away"]] = x["time"]
     out = [f"# NHL DAILY DEEP DIVE, {datetime.strptime(date, '%Y%m%d').strftime('%a %b %d, %Y')}", "",
-           "Format is fixed (CLAUDE.md mandate). Prices on win-by-two are real DraftKings numbers via ESPN. ESPN has no price for shots props. * = goalie expected, not confirmed.", ""]
+           "Format is fixed (CLAUDE.md mandate). (#n) = team's league rank by points % (win % breaks ties). Times are Central. Prices on win-by-two are real DraftKings numbers via ESPN. ESPN has no price for shots props. * = goalie expected, not confirmed.", ""]
     # ---------------- A: win by two
     A = []
     for x in games:
@@ -92,14 +94,14 @@ def main(date):
         base = 50 + 50 * (.30 * n2 / max(1, len(lm)) + .20 * w2s(tm) + .25 * pm + .25 * gw)
         add, btxt = bonuses(R, tm, op); sc = min(100, base + add)
         rec = R.loc[tm]; vd = verdict(sc, n2, 5, 4)
-        A.append(dict(_s=sc, _vd=vd, _tm=tm, _price=price, _p=price, Team=tm, Game=f"{x['away']} @ {x['home']}", Goalie=goalie_txt(og), Take=f"**{vd}** {tm} -1.5 ({fmt_price(price)})",
+        A.append(dict(_s=sc, _vd=vd, _tm=tm, _price=price, _p=price, Team=nm(tm), Game=f"{nm(x['away'])} @ {nm(x['home'])}, {x['time']}", Goalie=goalie_txt(og), Take=f"**{vd}** {tm} -1.5 ({fmt_price(price)})", _n2=n2, _avg=sum(lm) / len(lm),
                       **{"Last 10 (win by 2+)": f"{n2} of 10", "Last 10 margins": ", ".join(f"{v:+d}" for v in lm), "Last 10 AVG margin": f"{sum(lm)/len(lm):+.1f}",
                          "Win %": f"{rec.winpct:.3f} ({int(rec.w)}-{int(rec.l-rec.otl)}-{int(rec.otl)})", "Bonuses": btxt, "PREDICTIVE PROBABILITY": f"{round(sc)}%"}))
-    A.sort(key=lambda r: -r["_s"])
+    A.sort(key=lambda r: (-r["_n2"], -r["_avg"]))   # MANDATE: best last-10 win-by-2 count first; tiebreak last-10 AVG margin
     cols = ["Team", "Game", "Goalie", "Take", "Last 10 (win by 2+)", "Last 10 margins", "Last 10 AVG margin", "Win %", "Bonuses", "PREDICTIVE PROBABILITY"]
     cols_show = ["Team (lays -1.5)" if c == "Team" else ("Opp goalie (SV%)" if c == "Goalie" else c) for c in cols]
     rowsA = [{("Team (lays -1.5)" if c == "Team" else ("Opp goalie (SV%)" if c == "Goalie" else c)): r[c] for c in cols} for r in A]
-    out += ["## A. WIN BY TWO (-1.5), every game on the slate", "", md(rowsA, cols_show), ""]
+    out += ["## A. WIN BY TWO (-1.5), ranked by last 10 games won by 2+ (tiebreak: last-10 AVG margin)", "", md(rowsA, cols_show), ""]
     take = [r for r in A if r["_vd"] == "TAKE"]
     if take:
         dec = np.prod([1 + amer_prof(r["_price"]) for r in take]); legs = " + ".join(f"{r['_tm']} -1.5 ({fmt_price(r['_price'])})" for r in take)
@@ -127,7 +129,7 @@ def main(date):
             mu = (.5 * x.shots_on_goal.mean() + .5 * np.mean(cnt)) * ((sa[o] / lgsf) * .6 + .4); po = sb.pois_ge(mu, k)
             gw, _ = goalie_weak(og); base = max(.5, min(.99, .30 * l10 / 10 + .20 * se + .15 * po + .35 * min(.99, se * (1 + .30 * (gw - .5))))) * 100
             add, btxt = bonuses(R, tm, o); sc = min(100, base + add); vd = verdict(sc, l10, 6, 5)
-            res.append(dict(_s=sc, _vd=vd, _n=p["name"], Player=p["name"], Game=f"{tm} vs {o}", **{"Opp goalie (SV%)": goalie_txt(og)}, Take=f"**{vd}** {lab}", **{"Last 10": f"{l10} of 10", "Last 10 shot count": ", ".join(map(str, cnt)),
+            res.append(dict(_s=sc, _vd=vd, _n=p["name"], Player=p["name"], Game=f"{nm(tm)} vs {nm(o)}, {tmap[tm]}", **{"Opp goalie (SV%)": goalie_txt(og)}, Take=f"**{vd}** {lab}", **{"Last 10": f"{l10} of 10", "Last 10 shot count": ", ".join(map(str, cnt)),
                        "Last 10 AVG": f"{np.mean(cnt):.1f}", "Bonuses": btxt, "PREDICTIVE PROBABILITY": f"{round(sc)}%"}))
         return sorted(res, key=lambda r: -r["_s"])
     scol = ["Player", "Game", "Opp goalie (SV%)", "Take", "Last 10", "Last 10 shot count", "Last 10 AVG", "Bonuses", "PREDICTIVE PROBABILITY"]
