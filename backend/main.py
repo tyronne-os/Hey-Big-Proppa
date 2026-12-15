@@ -1877,6 +1877,27 @@ def api_h2h_player(player_id: str, market: str = "rushyds", game_id: str | None 
     return h2h.analyze(player_id, market, game_id)
 
 
+@app.post("/api/scout/audit")
+def api_scout_audit(body: dict):
+    """Pre-bet check for a ticket: {legs: [{player_id, team, name?, market?, pos?}]} -> availability verdict per leg."""
+    import availability
+    import lake_sync
+    wk = lake_sync.current_week()
+    legs = [l for l in (body.get("legs") or []) if l.get("player_id") and l.get("team")]
+    out = availability.audit_legs(legs, int(body.get("season") or wk["season"]), int(body.get("week") or wk["week"]))
+    out["freshness"] = availability.data_freshness(out["season"])
+    return out
+
+
+@app.get("/api/scout/defense/{team}")
+def api_scout_defense(team: str, n: int = 5):
+    """What a defense allows per game by position over its last n games: yards and touchdowns, home/road split, league TD rank."""
+    import availability
+    import lake_sync
+    wk = lake_sync.current_week()
+    return availability.defense_profile(team.upper(), int(wk["season"]), int(wk["week"]), n=max(1, min(n, 17)))
+
+
 @app.get("/api/h2h/tickets")
 def api_h2h_tickets(day: str = "monday"):
     import h2h

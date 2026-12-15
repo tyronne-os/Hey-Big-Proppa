@@ -319,6 +319,25 @@ def _row(pid: str, dim: dict, vals: list[dict], market: str | None, game: dict, 
     return row
 
 
+def _guard(rows: list[dict], g: dict) -> list[dict]:
+    """Drop players who are out, off the depth chart or have not played lately (a benched QB, an injured WR1); tag the rest.
+    Never lets a guard failure break the board."""
+    try:
+        import availability
+        import lake_sync
+        wk = lake_sync.current_week()
+        season, week = int(wk["season"]), int(wk["week"])
+        kept = []
+        for r in rows:
+            v = availability.check(r["playerId"], _lake(r["team"]), season, week, r.get("pos", ""))
+            r["availability"] = {"status": v["status"], "reasons": v["reasons"], "role": v["role"]}
+            if v["bet"]:
+                kept.append(r)
+        return kept
+    except Exception:       # noqa: BLE001
+        return rows
+
+
 def boards(game_id: str) -> dict:
     g = find_game(game_id)
     if not g:
@@ -353,6 +372,7 @@ def boards(game_id: str) -> dict:
                         continue
                     rows.append(_row(pid, dim, vals, market, g, inj))
                 rows.sort(key=lambda r: (-(r["l5Avg"] or 0), -(r["seasonTotal"] or 0)))
+            rows = _guard(rows, g)
             per_team: dict[str, int] = {}
             kept = []
             for r in rows:
