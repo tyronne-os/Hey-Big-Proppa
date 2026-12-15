@@ -26,3 +26,9 @@
 - Bonuses, +7 each: (1) player's team is its division leader (points %); (2) opposing team has a losing record (wins < losses incl. OT/SO losses); (3) division leader that is also top 3% in win% (1 team of 32) .
 - Always print the honesty note beneath the board: the bonuses and goalie weight did NOT predict shot overs in the lake backtest (goalie corr -0.002; team win% flat), so the score ranks consistency, it is not a true probability; ESPN gives no shots-prop prices.
 - Implemented in `scripts/nhl_score_board.py` (run `scripts/nhl_deepdive.py` first).
+
+## MANDATE (HARD-CODED, ZERO DEVIATION): the daily NHL deep dive is this exact board, every day
+- The ONLY approved output is what `python scripts/nhl_daily_board.py [YYYYMMDD]` prints (also saved to `docs/boards/NHL-YYYY-MM-DD.md`). Paste that text VERBATIM. Do not reorder columns, rename headings, add or drop sections, soften TAKE/LEAN/PASS, or rewrite the honesty note. Commentary goes only AFTER the pasted board and must be short.
+- Sections, always in this order: A win-by-two board (every game; Last 10 win-by-2 count, Last 10 margins, Last 10 AVG margin, Win % with record, Bonuses, PREDICTIVE PROBABILITY last) + the $10 parlay of TAKE legs at real prices; B shots for top-2-in-division teams facing a weak goalie; C Beast Jr (#2 scorer per team); rules and honesty note.
+- Any change to the format, thresholds or bonuses is made in `scripts/nhl_daily_board.py` only when the user asks, and this file is updated in the same commit.
+- This supersedes the earlier shots-board mandate above (same rules, now enforced by the script). Win-by-two uses the same three +7 bonuses.
