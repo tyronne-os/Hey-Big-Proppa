@@ -37,3 +37,8 @@
 - Section A is ALWAYS sorted by "Last 10 (win by 2+)" count, highest first; ties broken by Last 10 AVG margin, highest first. Not by score, not by price.
 - Every team name carries its league rank in parentheses, e.g. `NJ (#2)`: rank by points % across all 32 teams, win % breaking ties. Every game shows its start time in Central Time (e.g. `6:00 PM CT`).
 - These are the ONLY additions to the format. Nothing else changes unless the user asks. Enforced in `scripts/nhl_daily_board.py`.
+
+## MANDATE (ZERO DEVIATION): shots sections sorted by last 10 (set 2026-12-15)
+- Sections B and C are ALWAYS sorted by "Last 10" hit count, highest first; ties broken by Last 10 AVG (highest first), then by PREDICTIVE PROBABILITY. Every game cell carries both teams' league rank (#n) and the start time in Central Time.
+- Section C picks every team's #2 scorer on the slate, sorts them this way, and shows the top 10.
+- Enforced in `scripts/nhl_daily_board.py`. Nothing else changes unless the user asks.

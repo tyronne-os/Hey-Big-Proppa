@@ -129,20 +129,21 @@ def main(date):
             mu = (.5 * x.shots_on_goal.mean() + .5 * np.mean(cnt)) * ((sa[o] / lgsf) * .6 + .4); po = sb.pois_ge(mu, k)
             gw, _ = goalie_weak(og); base = max(.5, min(.99, .30 * l10 / 10 + .20 * se + .15 * po + .35 * min(.99, se * (1 + .30 * (gw - .5))))) * 100
             add, btxt = bonuses(R, tm, o); sc = min(100, base + add); vd = verdict(sc, l10, 6, 5)
-            res.append(dict(_s=sc, _vd=vd, _n=p["name"], Player=p["name"], Game=f"{nm(tm)} vs {nm(o)}, {tmap[tm]}", **{"Opp goalie (SV%)": goalie_txt(og)}, Take=f"**{vd}** {lab}", **{"Last 10": f"{l10} of 10", "Last 10 shot count": ", ".join(map(str, cnt)),
+            res.append(dict(_s=sc, _vd=vd, _n=p["name"], _l10=l10, _avg=float(np.mean(cnt)), Player=p["name"], Game=f"{nm(tm)} vs {nm(o)}, {tmap[tm]}", **{"Opp goalie (SV%)": goalie_txt(og)}, Take=f"**{vd}** {lab}", **{"Last 10": f"{l10} of 10", "Last 10 shot count": ", ".join(map(str, cnt)),
                        "Last 10 AVG": f"{np.mean(cnt):.1f}", "Bonuses": btxt, "PREDICTIVE PROBABILITY": f"{round(sc)}%"}))
-        return sorted(res, key=lambda r: -r["_s"])
+        # MANDATE: best last-10 hit count first; tiebreak last-10 AVG, then score
+        return sorted(res, key=lambda r: (-r["_l10"], -r["_avg"], -r["_s"]))
     scol = ["Player", "Game", "Opp goalie (SV%)", "Take", "Last 10", "Last 10 shot count", "Last 10 AVG", "Bonuses", "PREDICTIVE PROBABILITY"]
     # B: teams in top 2 of their division AND facing a weak goalie (shrunk SV% < .900)
     topteams = [t for t in opp if R.loc[t, "div"] and (R[R["div"] == R.loc[t, "div"]].ptspct.rank(ascending=False, method="min")[t] <= 2) and goalie_weak(opp[t][1])[1] < .900]
     B = shots_rows(S[S.team.isin(topteams) & (S.rk_sog <= 2)])
-    out += ["## B. SHOTS ON GOAL, top-2-in-division teams facing a weak goalie (shrunk SV% under .900), their top 2 shooters", "",
+    out += ["## B. SHOTS ON GOAL, top-2-in-division teams facing a weak goalie (shrunk SV% under .900), their top 2 shooters, ranked by last 10 (tiebreak: last-10 AVG, then score)", "",
             f"Teams: {', '.join(sorted(topteams)) or 'none'}", "", md(B, scol) if B else "No qualifying players.", ""]
     tk = [r["Player"] + " " + r["Take"].replace("**TAKE** ", "") for r in B if r["_vd"] == "TAKE"]
     out += [f"**SHOTS TICKET B ({len(tk)} legs):** " + ("; ".join(tk) if tk else "NO TAKE LEGS. PASS."), ""]
     # C: Beast Jr
     C = shots_rows(S[S.team.isin(opp.keys()) & (S.rk_pts == 2)])[:10]
-    out += ["## C. BEAST JR, the #2 scorer (points per game) on each team, top 10 by score", "", md(C, scol), ""]
+    out += ["## C. BEAST JR, the #2 scorer (points per game) on each team, top 10 by last 10 (tiebreak: last-10 AVG, then score)", "", md(C, scol), ""]
     tk = [r["Player"] + " " + r["Take"].replace("**TAKE** ", "") for r in C if r["_vd"] == "TAKE"]
     out += [f"**BEAST JR TICKET ({len(tk)} legs):** " + ("; ".join(tk) if tk else "NO TAKE LEGS. PASS."), ""]
     out += ["## RULES AND HONESTY NOTE (printed every day)", "",
