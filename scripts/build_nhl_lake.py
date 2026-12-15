@@ -4,6 +4,7 @@ NHL data lake, three markets only: SHOTS ON GOAL, MONEYLINE, ANYTIME GOAL. Sourc
   python scripts/build_nhl_lake.py                    # 2026-27 regular season from the first game to today
   python scripts/build_nhl_lake.py 2026-10-01 2026-12-15
 
+Also runs fetch_hockeyref_skaters.py -> skater_season.csv (mandate, see CLAUDE.md).
 Writes lake/gold/nhl/ (CSV, committed):
   games.csv         one row per game: teams, score, who won, overtime/shootout, DraftKings moneyline / puck line / total
   player_games.csv  one row per skater per game: TOI, goals, assists, shots on goal, plus the other box-score counts
@@ -207,3 +208,9 @@ def main():
 
 if __name__ == "__main__":
     main()
+    try:  # mandate: Hockey-Reference skater table is part of every NHL update (one polite request; failure keeps the old file)
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import fetch_hockeyref_skaters
+        fetch_hockeyref_skaters.main()
+    except Exception as e:
+        print("hockey-reference step skipped:", e)
