@@ -14,11 +14,11 @@ OUT = Path(__file__).resolve().parent.parent / "lake" / "gold" / "nhl" / "skater
 
 
 class P(HTMLParser):
-    def __init__(s):
-        super().__init__(); s.rows = []; s.cur = None; s.stat = None; s.intable = False; s.buf = ""
+    def __init__(s, table="player_stats"):
+        super().__init__(); s.table = table; s.rows = []; s.cur = None; s.stat = None; s.intable = False; s.buf = ""
     def handle_starttag(s, t, a):
         a = dict(a)
-        if t == "table": s.intable = a.get("id") == "player_stats"
+        if t == "table": s.intable = a.get("id") == s.table
         elif s.intable and t == "tr": s.cur = {}
         elif s.intable and s.cur is not None and t in ("td", "th"):
             s.stat = a.get("data-stat"); s.buf = ""

@@ -212,5 +212,7 @@ if __name__ == "__main__":
         sys.path.insert(0, str(Path(__file__).resolve().parent))
         import fetch_hockeyref_skaters
         fetch_hockeyref_skaters.main()
+        import fetch_hockeyref_standings
+        fetch_hockeyref_standings.main()
     except Exception as e:
         print("hockey-reference step skipped:", e)
