@@ -18,3 +18,11 @@
 - Backtested on the lake (535 games): market-anchored win-by-2 probabilities are calibrated; adding team-form "adjustments" made them WORSE (log-loss .558 market-only vs .566 blend; when blend > market by 5 pts the hit rate matched the market, not the blend).
 - Shots-on-goal: a rolling-average + hit-rate model has NO out-of-sample skill against DraftKings lines (rated 60-70% overs hit 49%). League-wide over rate falls with the line (49.9% at 1.5, 44.5% at 2.5, 43.3% at 3.5).
 - So: never present a model probability as an edge unless it beat the market out-of-sample. Show the market-only probability next to any adjusted one, and say plainly when EV is negative. Prop prices from ESPN do not exist (lines only): label them estimated.
+
+## MANDATE: NHL shots-on-goal board format and scoring (set 2026-12-15; applies to every NHL board)
+- Language is deterministic: every leg says TAKE, LEAN or PASS and the exact market ("O 2.5", "3+ SOG"). No hedging in the Take column.
+- Column order, always: Player | Game | Opp goalie (SV%) | Take | Last 10 (e.g. "8 of 10") | Last 10 shot count | **Last 10 AVG (pure fact, the plain mean of those ten counts)** | Bonuses | **PREDICTIVE PROBABILITY (always the last column)**.
+- Score scale 50-100, capped at 100. Base = 30% last-10 hit rate + 20% season hit rate + 15% projected-shots Poisson + 35% goalie-weighted season rate (goalie strength = opposing starter's SV%, shrunk toward .900 by GP/(GP+12)).
+- Bonuses, +7 each: (1) player's team is its division leader (points %); (2) opposing team has a losing record (wins < losses incl. OT/SO losses); (3) division leader that is also top 3% in win% (1 team of 32) .
+- Always print the honesty note beneath the board: the bonuses and goalie weight did NOT predict shot overs in the lake backtest (goalie corr -0.002; team win% flat), so the score ranks consistency, it is not a true probability; ESPN gives no shots-prop prices.
+- Implemented in `scripts/nhl_score_board.py` (run `scripts/nhl_deepdive.py` first).
