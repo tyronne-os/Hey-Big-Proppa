@@ -48,3 +48,8 @@
 ## MANDATE: real DraftKings prices on every leg (set 2026-12-15)
 - Every shots leg on the daily board shows its real DraftKings price in the Take cell, e.g. `**TAKE** O 2.5 (-135)`: the shots-total OVER price for O x.5 legs, the milestone price for 3+ legs. Shots tickets B and C print their total odds and the $10 payout, with the Same Game Parlay repricing note.
 - Source: ESPN propBets `odds.american`, stored by `scripts/build_nhl_lake.py` in `props_lines.csv`. The board's header and rules note say all prices are real DraftKings odds.
+
+## STANDING NOTE: the user's sportsbooks (set 2026-12-24)
+- The user bets on **bet365 first, sometimes DraftKings. No FanDuel.** Build tickets for bet365 first.
+- ESPN's feed carries **only DraftKings** (checked 2026-12-24: core odds lists provider 100 only). So every price we show is a DraftKings price: label it "DraftKings" and tell the user to confirm the bet365 price before betting. Never present a DraftKings price as a bet365 price.
+- A real bet365 feed would need a licensed odds API with a key (e.g. The Odds API) added via the environment allowlist and request_credential, only if the user asks. Never scrape bet365 or get around its bot protection.
