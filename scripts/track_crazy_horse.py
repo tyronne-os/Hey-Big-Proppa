@@ -1,8 +1,9 @@
 """
 Track a cross-sport crazy-horse ticket leg by leg from ESPN final scores.
-  python scripts/track_crazy_horse.py [lake/gold/crazy_horse/CH-2026-12-24.json]
+  python scripts/track_crazy_horse.py [lake/gold/crazy_horse/CH-2026-12-24-v4.json]
 Team legs win when (team score - opponent score) > need_margin_over; player legs (kind "player_stat") win when
-the box-score stat is over the line:
+the box-score stat is over the line; "anytime_td" legs on any rushing/receiving/return TD; "combo" legs when every part wins.
+CHECK means the player is not in the box score (possible void):
   NBA moneyline -> 0, NHL -1.5 -> 1.5, NFL alt spread -X -> X. Writes the status back into the ticket file.
 """
 import json, sys
@@ -25,9 +26,38 @@ def player_stat(s, leg):
     return None
 
 
+def in_box(s, player):
+    """True if the player appears anywhere in the box score (else he likely did not play and the book voids the leg)."""
+    return any(a["athlete"]["displayName"] == player for tp in (s.get("boxscore") or {}).get("players", [])
+               for blk in tp.get("statistics", []) for a in blk.get("athletes", []))
+
+
+def touchdowns(s, player):
+    """Rushing, receiving and return touchdowns (what an anytime-TD bet pays on; passing TDs do not count)."""
+    n = 0
+    for tp in (s.get("boxscore") or {}).get("players", []):
+        for blk in tp.get("statistics", []):
+            if blk.get("name") not in ("rushing", "receiving", "kickReturns", "puntReturns"): continue
+            for i, k in enumerate(blk.get("keys") or []):
+                if not k.endswith("Touchdowns"): continue
+                n += sum(int(float(a["stats"][i])) for a in blk.get("athletes", []) if a["athlete"]["displayName"] == player and a.get("stats"))
+    return n
+
+
 def grade(leg):
+    if leg.get("kind") == "combo":      # same-game pair: every part must win
+        parts = [grade({**leg, **q}) for q in leg["parts"]]; st = [x[0] for x in parts]
+        out = "LOSS" if "LOSS" in st else "CHECK" if "CHECK" in st else "WIN" if all(x == "WIN" for x in st) else "PENDING" if all(x == "PENDING" for x in st) else "LIVE"
+        return out, " + ".join(f"[{a}] {b}" for a, b in parts)
     s = get(f"https://site.api.espn.com/apis/site/v2/sports/{leg['sport_path']}/summary?event={leg['event_id']}")
     comp = s["header"]["competitions"][0]; st = comp["status"]["type"]
+    if leg.get("kind") in ("player_stat", "anytime_td") and st.get("completed") and not in_box(s, leg["player"]):
+        return "CHECK", f"{leg['player']} is not in the box score: probably did not play, check whether the book voided it"
+    if leg.get("kind") == "anytime_td":
+        n = touchdowns(s, leg["player"]); shown = f"{leg['player']} {n} TD"
+        if st.get("completed"): return ("WIN" if n else "LOSS"), shown
+        if st.get("state") == "in": return ("WIN" if n else "LIVE"), shown
+        return "PENDING", st.get("shortDetail", "")
     if leg.get("kind") == "player_stat":
         v = player_stat(s, leg)
         shown = f"{leg['player']} {leg['stat_key']} {v if v is not None else 0:g} (needs over {leg['line']})"
@@ -59,4 +89,4 @@ def main(path):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else "lake/gold/crazy_horse/CH-2026-12-24.json")
+    main(sys.argv[1] if len(sys.argv) > 1 else "lake/gold/crazy_horse/CH-2026-12-24-v4.json")
