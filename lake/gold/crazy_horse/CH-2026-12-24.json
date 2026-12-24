@@ -15,9 +15,7 @@
    "note": "",
    "team": "CAR",
    "need_margin_over": 1.5,
-   "sport_path": "hockey/nhl",
-   "status": "PENDING",
-   "detail": "12/26 - 7:00 PM EST"
+   "sport_path": "hockey/nhl"
   },
   {
    "league": "NHL",
@@ -31,9 +29,7 @@
    "note": "",
    "team": "WSH",
    "need_margin_over": 1.5,
-   "sport_path": "hockey/nhl",
-   "status": "PENDING",
-   "detail": "12/26 - 8:00 PM EST"
+   "sport_path": "hockey/nhl"
   },
   {
    "league": "NBA",
@@ -111,9 +107,7 @@
    "note": "alt-spread price ESTIMATED (ESPN has no alt lines)",
    "team": "HOU",
    "need_margin_over": 9.5,
-   "sport_path": "football/nfl",
-   "status": "PENDING",
-   "detail": "12/24 - 8:15 PM EST"
+   "sport_path": "football/nfl"
   },
   {
    "league": "NFL",
@@ -127,9 +121,7 @@
    "note": "alt-spread price ESTIMATED (ESPN has no alt lines)",
    "team": "JAX",
    "need_margin_over": 6.5,
-   "sport_path": "football/nfl",
-   "status": "PENDING",
-   "detail": "12/27 - 8:20 PM EST"
+   "sport_path": "football/nfl"
   },
   {
    "league": "NFL",
@@ -143,9 +135,7 @@
    "note": "alt-spread price ESTIMATED (ESPN has no alt lines)",
    "team": "DET",
    "need_margin_over": 9.5,
-   "sport_path": "football/nfl",
-   "status": "PENDING",
-   "detail": "12/28 - 8:15 PM EST"
+   "sport_path": "football/nfl"
   }
  ],
  "total_decimal": 310.6778607947005,
@@ -154,5 +144,6 @@
  "hit_prob": 0.0018744996942653958,
  "id": "CH-2026-12-24",
  "book": "DraftKings prices (user bets bet365 first: confirm bet365 prices)",
- "summary": "0/9 won, ALIVE"
+ "summary": "0/9 won, ALIVE",
+ "status": "SUPERSEDED by CH-2026-12-24-v2"
 }
