@@ -1,0 +1,460 @@
+date,team,description,is_trade
+2026-12-20T08:00Z,IND,Signed G Blake Wesley to a rest-of-season contract.,False
+2026-12-19T08:00Z,IND,Signed G Blake Wesley.,False
+2026-12-17T08:00Z,DEN,Acquired G Kriss Dunn and Fs Rui Hachimura and Derrick Jones Jr. from the L.A. Clippers in exchange for Fs Aaron Gordon and Zeke Nnaji and draft consideration.,True
+2026-12-11T08:00Z,NO,"Acquired F Michael Porter Jr., G Terance Mann and draft consideration from Brooklyn in exchange for F Trey Murphy III and G Jordan Poole.",True
+2026-12-08T08:00Z,WSH,Signed F John Ukomadu to a two-way contract. Waived G Reece Beekman.,False
+2026-12-07T08:00Z,SAC,Waived F Mason Plumlee.,False
+2026-12-03T08:00Z,SAC,Fired head coach Doug Christie.,False
+2026-12-03T08:00Z,PHX,"Acquired G Dejounte Murray, a future second-round pick and a second-round pick swap from New Orleans in exchange for G Jalen Green.",True
+2026-12-03T08:00Z,NO,"Acquired G Jalen Green from Phoenix Suns for G Dejounte Murray, a future second-round pick and a second-round pick swap.",True
+2026-12-02T08:00Z,UTAH,Signed G Cam Thomas to a rest-of-season contract. Waived C Tony Bradley.,False
+2026-11-30T08:00Z,UTAH,Signed G Cam Thomas to a rest-of-season contract. Waived C Tony Bradley.,False
+2026-11-29T08:00Z,DAL,Assigned C Moussa Cisse to the G-League.,False
+2026-11-27T08:00Z,MEM,Signed C Lawson Lovering to a 10-day contract.,False
+2026-11-24T08:00Z,CHI,Waived C Orlando Robinson.,False
+2026-11-23T08:00Z,SAC,Signed G Gabe Vincent to a rest-of-season contract.,False
+2026-11-18T08:00Z,CLE,Signed G Zack Austin to a two-way contract. Waived F Riley Minix.,False
+2026-11-17T08:00Z,UTAH,Signed C Jonas Aidoo to a two-way contract.,False
+2026-11-16T08:00Z,UTAH,Waived G Trey Alexander.,False
+2026-11-16T08:00Z,ATL,Waived G Keshon Gilbert.,False
+2026-11-15T08:00Z,CLE,Guaranteed SG Mario Hezonja's full contract salary.,False
+2026-11-13T08:00Z,MIN,Signed C Johni Broome to a two-way contract.,False
+2026-11-13T08:00Z,CHI,Signed C Orlando Robinson to a rest-of-season contract.,False
+2026-11-11T08:00Z,LAL,Signed F Carson Cooper to a two-way contract. Waived C Lawson Lovering.,False
+2026-11-10T08:00Z,LAL,Waived C Lawson Lovering.,False
+2026-11-08T08:00Z,OKC,Waived F Dalen Terry.,False
+2026-11-08T08:00Z,SAC,Traded G Nique Clifford to the Oklahoma City Thunder.,True
+2026-11-07T08:00Z,MEM,Signed G Richie Saunders to two-way contract.,False
+2026-11-05T08:00Z,TOR,Signed G Kevin McCullar Jr. to a two-way contract.,False
+2026-11-05T08:00Z,CLE,Signed F Norchad Omier to a two-way contract. Waived F Riley Minix.,False
+2026-11-04T08:00Z,OKC,Signed F Dalen Terry to a contract for the remainder of the season.,False
+2026-11-03T08:00Z,MIN,Waived F Enrique Freeman.,False
+2026-11-01T07:00Z,CHA,Exercised the third-year team options on Fs Kon Knueppel and Liam McNeeley.,False
+2026-10-28T07:00Z,LAL,Waived F AK Okereke. Signed C Lawson Lovering to a two-way contract.,False
+2026-10-27T07:00Z,MIN,Signed F Enrique Freeman to a two-way contract.,False
+2026-10-23T07:00Z,SAC,Signed G Sean Pedulla to a two-way contract.,False
+2026-10-23T07:00Z,NY,Waived G Kevin McCullar Jr..,False
+2026-10-19T07:00Z,CHA,Signed G Brandon Miller to a multiyear contract extension.,False
+2026-10-19T07:00Z,MEM,Waived G Walter Clayton Jr. and G Micah Peavy.,False
+2026-10-19T07:00Z,OKC,Re-signed G Cason Wallace to a rookie-scale contract extension.,False
+2026-10-19T07:00Z,SAC,Waived G Adam Flagler.,False
+2026-10-19T07:00Z,PHX,Signed F Oso Ighodaro to a multiyear contract extension. Claimed F Drew Timme off waivers. Converted C Duop Reath's contract to a two-way contract. Waived F CJ Huntley and G Koby Brea.,False
+2026-10-19T07:00Z,MIL,Waived G Kevin Porter Jr.,False
+2026-10-19T07:00Z,LAL,Waived F Dalton Knecht.,False
+2026-10-19T07:00Z,HOU,Waived Sean Pedulla. Converted Fs Oscar Tshiebwe and Julian Phillips's contract to two-way contracts.,False
+2026-10-19T07:00Z,DAL,Waived F Dwight Powell.,False
+2026-10-17T07:00Z,CHA,Waived Gs. Jarkel Joiner and Latrell Wrightsell.,False
+2026-10-17T07:00Z,MEM,Waived F Zach Cleveland.,False
+2026-10-17T07:00Z,TOR,"Converted the contract of C Nate Bittle to a two-way contract. Waived Gs Nimari Burnett, Jalen Celestine, Tyreke Key, F Tyson Degenhart and C Jamarion Sharp.",False
+2026-10-17T07:00Z,WSH,"Waived Gs Nolan Hickman, Trevor Keels, Alondes Williams and F Chris Livington.",False
+2026-10-17T07:00Z,UTAH,Claimed C Tony Bradley off waivers. Converted the contract of F Harrison Ingram to a twpo-way contract. Waived C Jonas Aidoo and G Tamar Bates.,False
+2026-10-17T07:00Z,OKC,"Waived F Buddy Boeheim, C Christoph Tilly and Gs. Nate Johnson, Dariq Whitehead and Lamar Wilderson.",False
+2026-10-17T07:00Z,SAC,Waived Gs Elfrid Payton and Tristen Newton. Waived F Viktor Lakhin.,False
+2026-10-17T07:00Z,POR,Waived F Jeremy Sochan.,False
+2026-10-17T07:00Z,PHX,Waived G Kennedy Chandler and Fs Haywood Highsmith and Phillip Wheeler.,False
+2026-10-17T07:00Z,PHI,"Waived Fs Cris Carroll, Taye Fields and Dillon Jones. Waived G Jameer Nelson Jr.",False
+2026-10-17T07:00Z,ORL,Waived Fs Malaki Branham and Kevin Knox II. Waived G JD Davison.,False
+2026-10-17T07:00Z,NY,Waived Gs Bruce Brown and Dink Pate.,False
+2026-10-17T07:00Z,MIN,"Waived Fs Enrique Freeman, KJ Martin, Norchad Omier, Drew Timme and G Antonio Reeves.",False
+2026-10-17T07:00Z,MIL,"Waived Fs Johni Broome, Pete Nance, G Marcus Garrett and C Jake Stephens.",False
+2026-10-17T07:00Z,MIA,Waived Fs Ezra Ausar and Gabe Madsen. Waived G Bez Mbeng and C Kylor Kelley.,False
+2026-10-17T07:00Z,LAL,Waived C Rafael Castro and F Niwa Tait-Jones.,False
+2026-10-17T07:00Z,LAC,"Signed G Cam Christie to a two-way contract. Waived Gs Miye Oni, Jahmyl Telfort and Blake Wesley.",False
+2026-10-17T07:00Z,IND,"Waived Cs Keba Keita, Rienk Mast and F James Johnson.",False
+2026-10-17T07:00Z,HOU,"Waived Gs Bryce Harris, Caleb McConnell and F Cameron Matthews.",False
+2026-10-17T07:00Z,GS,"Waived Fs Tyler Burton, Dalen Terry and Alex Toohey.",False
+2026-10-17T07:00Z,DET,Waived F John Ukomadu. Waived G Brice Williams.,False
+2026-10-17T07:00Z,DEN,Waived G Dame Goodwin and Fs Coleman Hawkins and Emanuel Miller.,False
+2026-10-17T07:00Z,DAL,Waived Gs Seth Lundy and John Poulakidas.,False
+2026-10-17T07:00Z,CLE,"Waived Fs Rashaun Agee, Tre'Von Spillers and Gs Zack Austin and Noam Yaacov.",False
+2026-10-17T07:00Z,CHI,"Waived G Brandon Boston, Fs Jalen Bridges, Drew Peterson and C Orlando Robinson.",False
+2026-10-17T07:00Z,NO,Waived F Jalon Moore.,False
+2026-10-17T07:00Z,BOS,"Converted the contract of G Devin Carter to a two-way contract. Waived Fs Tucker Devries, Gabe McGlothan, Gs Hayden Gray and Milos Uzan.",False
+2026-10-17T07:00Z,ATL,Waived F Cameron Corhen and G Kobe Johnson.,False
+2026-10-16T07:00Z,CHA,Waived G Pat Connaughton.,False
+2026-10-16T07:00Z,SA,Waived G Kendall Brown.,False
+2026-10-16T07:00Z,POR,Waived G Caleb Houstan.,False
+2026-10-16T07:00Z,DAL,Waived Fs Guillermo Diaz-Graham and Jorge Diaz-Graham.,False
+2026-10-16T07:00Z,NO,Waived C Hunter Dickinson.,False
+2026-10-16T07:00Z,BOS,Re-signed G Payton Pritchard to a veteran extension.,False
+2026-10-15T07:00Z,SAC,Converted the contract of F Leaky Black to a two-way contract.,False
+2026-10-14T07:00Z,TOR,Waived C Trey Jemison III.,False
+2026-10-14T07:00Z,SA,"Waived G Taelon Peter, F Terry Taylor and C Malik Williams.",False
+2026-10-14T07:00Z,LAL,Waived F Cole Swider.,False
+2026-10-14T07:00Z,DEN,Waived C Steven Crowl.,False
+2026-10-14T07:00Z,CLE,Waived G Jaxson Robinson.,False
+2026-10-13T07:00Z,UTAH,Waived F Mohamed Wague.,False
+2026-10-13T07:00Z,SA,Waived G R.J. Davis.,False
+2026-10-13T07:00Z,DEN,Waived F Pedro Bradshaw.,False
+2026-10-13T07:00Z,ATL,Waived G Isaac McKneely.,False
+2026-10-12T07:00Z,TOR,Waived G Chucky Hepburn.,False
+2026-10-12T07:00Z,DEN,Waived G Lonnie Walker IV.,False
+2026-10-12T07:00Z,NO,Waived G Caleb Houstan.,False
+2026-10-06T07:00Z,UTAH,Waived G Terrell Brown Jr.,False
+2026-10-06T07:00Z,OKC,Waived G Robert McCray V.,False
+2026-10-06T07:00Z,ORL,Waived G Johnell Davis.,False
+2026-10-06T07:00Z,LAC,Waived G Fletcher Loyer.,False
+2026-10-05T07:00Z,TOR,Waived G Andre Jackson Jr.,False
+2026-10-05T07:00Z,WSH,Waived G Jazian Gortman.,False
+2026-10-05T07:00Z,ORL,Waived G Mike Sharavjamts.,False
+2026-10-05T07:00Z,CHI,Waived G Isaiah Stevens.,False
+2026-10-02T07:00Z,DET,Re-signed C Jalen Duren to a contract.,False
+2026-10-01T07:00Z,TOR,Re-signed G Jamal Shead to a veteran extension.,False
+2026-10-01T07:00Z,UTAH,Waived G Jaelen House.,False
+2026-10-01T07:00Z,HOU,Waived C Rafael Castro.,False
+2026-10-01T07:00Z,CHI,Waived G Peter Suder and F Marquel Sutton.,False
+2026-09-29T07:00Z,PHX,Signed F Phillip Wheeler.,False
+2026-09-28T07:00Z,CHA,Waived G Rob Dillingham.,False
+2026-09-28T07:00Z,MEM,Signed Carson Cooper to a two-way contract. Waived C Lawson Lovering.,False
+2026-09-27T07:00Z,CHA,Acquired G Rob Dillingham from Chicago Bulls for G Buddy Hield.,True
+2026-09-27T07:00Z,CHI,Acquired G Buddy Hield from Charlotte in exchange for G Rob Dillingham.,True
+2026-09-25T07:00Z,MEM,Waived G D'Angelo Russell.,False
+2026-09-25T07:00Z,SAC,Waived Fs Gabe Levin and Tyrone Marshall Jr..,False
+2026-09-25T07:00Z,DET,Waived F Romeo Weems.,False
+2026-09-25T07:00Z,DAL,Re-signed F Dwight Powell.,False
+2026-09-25T07:00Z,CHI,Waived G Houston Mallette.,False
+2026-09-24T07:00Z,TOR,Waived G AJ Hoggard.,False
+2026-09-24T07:00Z,UTAH,Waived C Ibrahima Diallo and G Justin Harmon.,False
+2026-09-24T07:00Z,SA,Waived G Miles Barnstable.,False
+2026-09-24T07:00Z,POR,Waived F Keylan Boone and Gs Barry Dunning and Mark Sears.,False
+2026-09-24T07:00Z,MIN,Waived Fs Payton Sandfort and Nate Santos.,False
+2026-09-24T07:00Z,DET,Waived G Jordan Riley.,False
+2026-09-24T07:00Z,NO,Signed F Julian Reese to a two-way contract.,False
+2026-09-24T07:00Z,ATL,Waived G Keon Johnson.,False
+2026-09-23T07:00Z,SA,Waived G Jayden Nunn.,False
+2026-09-23T07:00Z,POR,Waived G Mark Armstrong and C Samson Johnson.,False
+2026-09-23T07:00Z,DEN,Waived G Boopie Miller.,False
+2026-09-22T07:00Z,CHA,"Waived G DJ Armstrong and C Tre Carroll. Acquired Gs Buddy Hield, Ryan Nembhard and cash considerations from Atlanta in exchange for F Dorian Finney-Smith.",True
+2026-09-22T07:00Z,MIN,Waived G Jalen Crutcher.,False
+2026-09-22T07:00Z,MIA,Claimed G Bez Mbeng off waivers. Signed G Pelle Larsson to a veteran contract extension.,False
+2026-09-22T07:00Z,DET,Signed G Ausar Thompson to a rookie-scale contract extension. Waived G Drake Allen.,False
+2026-09-22T07:00Z,DEN,Waived G Reese Dixon-Waters and F Keonte Jones.,False
+2026-09-22T07:00Z,NO,Waived F Solomon Washington.,False
+2026-09-21T07:00Z,TOR,Signed G Jaden Bradley. Converted G Malachi Smith to a two-way contract.,False
+2026-09-21T07:00Z,BKN,Waived G DJ Rodman and F Aaron Scott.,False
+2026-09-21T07:00Z,IND,Waived F Kowacie Reeves Jr. and G Jalen Warley.,False
+2026-09-21T07:00Z,GS,Signed F Graham Ike to a two-way contract.,False
+2026-09-21T07:00Z,NO,Waived G Dominique Daniels Jr.,False
+2026-09-19T07:00Z,MIN,Waived G Stephen Thompson.,False
+2026-09-19T07:00Z,GS,Waived F Elias Ralph.,False
+2026-09-19T07:00Z,NO,Waived G Markquis Nowell.,False
+2026-09-18T07:00Z,UTAH,Re-signed G Keyonte George to a rookie scale extension.,False
+2026-09-18T07:00Z,PHX,Waived G David Stockton.,False
+2026-09-18T07:00Z,MIN,Waived G Jules Bernard.,False
+2026-09-18T07:00Z,LAL,Waived F Anton Watson.,False
+2026-09-18T07:00Z,GS,Waived C Jacksen Moni.,False
+2026-09-18T07:00Z,DEN,Signed forward Cam Whitmore to a two-way contract.,False
+2026-09-18T07:00Z,ATL,Waived C William Baker.,False
+2026-09-17T07:00Z,PHX,Waived G Jordan Schakel.,False
+2026-09-17T07:00Z,CLE,Waived G Sean McNeil.,False
+2026-09-16T07:00Z,GS,Waived G Chance McMillian and G Deivon Smith.,False
+2026-09-16T07:00Z,NO,Waived C Aziz Bandaogo.,False
+2026-09-15T07:00Z,BKN,Waived G Dwight Murray Jr. and G Isaiah Wong.,False
+2026-09-15T07:00Z,IND,"Waived F Keion Brooks Jr., G Cameron Hildreth, F M.J. Iraldi and G Wade Taylor IV.",False
+2026-09-15T07:00Z,DET,Waived F Dawson Garcia and F Basheer Jihad.,False
+2026-09-15T07:00Z,NO,Waived F Johnny O'Neil.,False
+2026-09-11T07:00Z,BOS,Waived F Hank Morgan.,False
+2026-09-11T07:00Z,ATL,Waived Gs Devin Carter and Lamont Butler.,False
+2026-09-10T07:00Z,NO,Signed G Bennedict Mathurin to a contract.,False
+2026-09-10T07:00Z,ATL,Waived F Keyshawn Bryant.,False
+2026-09-09T07:00Z,NO,Waived F Taj Gibson.,False
+2026-09-09T07:00Z,ATL,Waived G Devon Higgs.,False
+2026-09-08T07:00Z,MEM,"Acquired G Micah Peavy, G Jordan Hawkins and draft considerations from New Orleans Pelicans for G AJ Johnson and F Taj Gibson.",True
+2026-09-08T07:00Z,CLE,Re-signed G James Harden.,False
+2026-09-08T07:00Z,NO,"Acquired G AJ Johnson and F Taj Gibson from Memphis in exchange for G Micah Peavy, G Jordan Hawkins and draft considerations.",True
+2026-09-03T07:00Z,CHA,Waived G Kyle Mangas.,False
+2026-09-03T07:00Z,HOU,Re-signed G Amen Thompson to a rookie scale extension.,False
+2026-09-02T07:00Z,CHA,Waived F Trey Townsend.,False
+2026-09-02T07:00Z,UTAH,Waived G Matthew Murrell.,False
+2026-09-02T07:00Z,CLE,Signed C Khalifa Diop to a contract.,False
+2026-08-29T07:00Z,UTAH,Acquired SG Josh Green and cash considerations from Minnesota Timberwolves for Fs John Konchar and Cody Williams.,True
+2026-08-29T07:00Z,MIN,Acquired Fs John Konchar and Cody Williams from Utah in exchange for SG Josh Green and cash considerations. Waived F John Konchar.,True
+2026-08-28T07:00Z,DEN,Waived F Julian Reese.,False
+2026-08-28T07:00Z,CLE,Waived F Cam Whitmore.,False
+2026-08-27T07:00Z,MIA,Signed C Nick Richards to a contract.,False
+2026-08-26T07:00Z,HOU,Signed C Rafael Castro to a two-way contract.,False
+2026-08-26T07:00Z,GS,Signed G Brandon Williams to a contract.,False
+2026-08-26T07:00Z,DEN,Signed F Bryce Hopkins to a two-way contract.,False
+2026-08-21T07:00Z,DAL,Waived G Klay Thompson.,False
+2026-08-20T07:00Z,CHA,Acquired G Dennis Schroder from Cleveland.,True
+2026-08-20T07:00Z,WSH,Acquired G Tre Mann from Charlotte. Received draft considerations from LA Clippers.,True
+2026-08-20T07:00Z,LAC,Acquired G Max Strus from Cleveland.,True
+2026-08-20T07:00Z,DEN,Acquired draft considerations from Cleveland Guardians for G Peyton Watson.,True
+2026-08-18T07:00Z,NO,Signed F Malik Dia to a two-way contract. Waived C Hunter Dickinson.,False
+2026-08-17T07:00Z,PHX,Signed F Haywood Highsmith.,False
+2026-08-17T07:00Z,IND,Signed G Braden Smith to a two-way contract.,False
+2026-08-17T07:00Z,HOU,Signed G Sean Pedulla to a two-way contract.,False
+2026-08-17T07:00Z,NO,Signed G Trendon Watford to a contract.,False
+2026-08-13T07:00Z,IND,Waived G Ethan Thompson.,False
+2026-08-12T07:00Z,PHX,Waived F Harwood Highsmith.,False
+2026-08-08T07:00Z,PHX,Re-signed G Dillon Brooks to a veteran extension.,False
+2026-08-05T07:00Z,HOU,Waived G JD Davison.,False
+2026-07-31T07:00Z,BKN,Signed F Moritz Wagner to a contract.,False
+2026-07-31T07:00Z,GS,Re-signed G De'Anthony Melton to a contract.,False
+2026-07-31T07:00Z,DEN,Signed F Spencer Jones to a contract.,False
+2026-07-31T07:00Z,CLE,Signed F Mario Hezonja to a contract.,False
+2026-07-30T07:00Z,CHA,Waived F Mouhamadou Gueye.,False
+2026-07-27T07:00Z,SAC,Waived G Isaiah Stevens.,False
+2026-07-26T07:00Z,MEM,Waived G Kentavious Caldwell-Pope.,False
+2026-07-26T07:00Z,PHI,Signed F LeBron James to a contract. Waived F Dalen Terry.,False
+2026-07-23T07:00Z,HOU,Re-signed F Jae'Sean Tate to a contract.,False
+2026-07-23T07:00Z,BOS,Re-signed G Jordan Walsh to a veteran extension.,False
+2026-07-22T07:00Z,SA,Re-signed G David Jones Garcia to a two-way contract.,False
+2026-07-22T07:00Z,IND,Re-signed F Jalen Slawson to a two-way contract.,False
+2026-07-22T07:00Z,DAL,Signed C Moussa Cisse to a contract.,False
+2026-07-22T07:00Z,ATL,Signed F Jalen Wilson to a two-way contract.,False
+2026-07-20T07:00Z,IND,Waived G Taelon Peter.,False
+2026-07-20T07:00Z,DAL,Waived F Tyler Smigh.,False
+2026-07-19T07:00Z,LAL,Signed F Ziairie Williams to a contrac.,False
+2026-07-19T07:00Z,ATL,"Acquired G Ryan Nembhard from Dallas and G Luguentz Dort from Oklahoma City in a three-team trade that sent F Zaccharie Risacher to Dallas. Dallas received draft consideration from Atlanta, while Oklahoma City received draft considerations from Atlanta and Dallas.",True
+2026-07-16T07:00Z,MIL,Re-signed G Gary Trent Jr. to a contract.,False
+2026-07-16T07:00Z,MIA,Re-signed C Vladislav Goldin to a two-way contract.,False
+2026-07-14T07:00Z,PHX,Signed G Luke Kennard to a multi-year contract.,False
+2026-07-14T07:00Z,DEN,Re-signed G Tyus Jones to a contract.,False
+2026-07-13T07:00Z,CHA,"Acquired G Grayson Allen, F Royce O'Neale and draft considerations from Phoenix Suns for F Miles Bridges and draft considerations.",True
+2026-07-13T07:00Z,MEM,Signed F Cameron Boozer to a rookie scale contract.,False
+2026-07-13T07:00Z,SA,Re-signed G Jordan McLaughlin to a contract.,False
+2026-07-13T07:00Z,PHX,"Acquired F Miles Bridges and draft considerations from Charlotte in exchange for G Grayson Allen, F Royce O'Neale and draft considerations.",True
+2026-07-12T07:00Z,MIN,Signed G Isaiah Evans to a contract.,False
+2026-07-12T07:00Z,LAL,Re-signed G Austin Reaves to a contract.,False
+2026-07-11T07:00Z,MIN,Signed F Isaiah Evans.,False
+2026-07-10T07:00Z,CHA,Acquired F Naz Reid and draft considerations from Minnesota Timberwolves for Gs LaMelo Ball and Josh Green.,True
+2026-07-10T07:00Z,UTAH,Signed C Jaxson Hayes and G Josh Okogie to contracts. Signed C Mo Bamba to a contract.,False
+2026-07-10T07:00Z,NY,Re-signed G Jordan Clarkson to a contract.,False
+2026-07-10T07:00Z,BKN,Acquired F Julius Randle from Minnesota. Waived G Malachi Smith. Signed F Joshua Jefferson to a rookie scale contract.,True
+2026-07-10T07:00Z,MIN,Acquired Gs LaMelo Ball and Josh Green from Charlotte in exchange for F Naz Reid and draft considerations. Re-signed Gs Jaylen Clark and Ayo Dosunmo to a contract.,True
+2026-07-10T07:00Z,HOU,Signed G Marcus Smart to a contract.,False
+2026-07-10T07:00Z,DEN,Signed F Trevon Brazile to a contract.,False
+2026-07-10T07:00Z,DAL,Signed F Tarik Biberovic to a contract.,False
+2026-07-10T07:00Z,CHI,Acquired C Nic Claxton from Brooklyn.,True
+2026-07-09T07:00Z,UTAH,Re-signed C Jusuf Nurkic to a contract.,False
+2026-07-09T07:00Z,MIL,Signed F Pete Nance to a contract.,False
+2026-07-09T07:00Z,IND,Signed F Larry Nance Jr. to a contract. Re-signed F Kobe Brown to a two-way contract.,False
+2026-07-09T07:00Z,HOU,Re-signed F Tari Eason to a contract.,False
+2026-07-09T07:00Z,GS,Re-signed C Charles Bassey to a contract.,False
+2026-07-09T07:00Z,BOS,Waived F Dalano Banton.,False
+2026-07-08T07:00Z,MEM,Acquired G AJ Johnson and draft consideration from Dallas. Acquired G D'Angelo Russell and draft consideration from Washington. Acquired F Isaiah Stewart from Detroit.,True
+2026-07-08T07:00Z,WSH,Acquired F Khris Middleton and draft consideration from Dallas.,True
+2026-07-08T07:00Z,UTAH,Acquired draft consideration from Los Angeles Lakers for C Walker Kessler.,True
+2026-07-08T07:00Z,SA,Re-signed F Harrison Barnes to a contract.,False
+2026-07-08T07:00Z,MIL,Acquired G Caris Levert from Detroit.,True
+2026-07-08T07:00Z,LAL,Acquired C Walker Kessler from Utah in exchange for draft consideration.,True
+2026-07-08T07:00Z,IND,Waived C Micah Potter.,False
+2026-07-08T07:00Z,DET,Acquired F John Collins from the L.A. Clippers. Acquired F Taurean Prince and G Garry Harris from Milwaukee. Acquired draft consideration from Memphis.,True
+2026-07-08T07:00Z,DEN,Waived C Jonas Valanciunas.,False
+2026-07-08T07:00Z,DAL,Acquired F Santi Aldama from Memphis. Acquired G Marcus Sasser from Detroit.,True
+2026-07-07T07:00Z,WSH,Signed C Felix Okpara to a two-way contract. Acquired C Deandre Ayton from Los Angeles Lakers.,True
+2026-07-07T07:00Z,UTAH,Signed G Trey Alexander to a two-way contract.,False
+2026-07-07T07:00Z,SAC,Re-signed F Precious Achiuwa to a contract.,False
+2026-07-07T07:00Z,PHX,Re-signed C Mark Williams and G Jordan Goodwin and Collin Gillespie to multi-year contracts.,False
+2026-07-07T07:00Z,LAL,Acquired G Jaden Hardy from Washington in exchange for draft considerations.,True
+2026-07-07T07:00Z,LAC,Re-signed G Kobe Sanders to a contract.,False
+2026-07-07T07:00Z,HOU,Signed G Bruce Thornton to a contract.,False
+2026-07-07T07:00Z,CLE,Re-signed C Thomas Bryant to a contract.,False
+2026-07-07T07:00Z,NO,Re-signed G Trey Alexander to a two-way contract.,False
+2026-07-06T07:00Z,CHA,Signed F Hannes Steinbach and G Christian Anderson to rookie scale contracts. Re-signed G Coby White to a contract. Signed Gs Michael Ajayi and Kylan Boswell to two-way contracts. Waived F Tosan Evbuomwan. Acquired F Dorian Finney-Smith and three second-round picks from Houston in exchange for cash considerations.,True
+2026-07-06T07:00Z,TOR,Signed F Kyle Anderson to a contract.,False
+2026-07-06T07:00Z,OKC,Acquired draft considerations from Atlanta Hawks for G Aaron Wiggins.,True
+2026-07-06T07:00Z,SA,Signed F Tobias Harris to a contract.,False
+2026-07-06T07:00Z,SAC,Waived G DeMar DeRozan.,False
+2026-07-06T07:00Z,PHX,Re-signed G Koby Brea to a two-way contract.,False
+2026-07-06T07:00Z,PHI,Signed G Anfernee Simons and F Dean Wade to contracts. Acquired G Jaylen Brown from the Boston Celtics. Signed C Ariel Hukporti to a contract.,True
+2026-07-06T07:00Z,NY,"Re-signed G Jose Alvarado, F Mohamed Diawara to contracts. Signed C Andre Drummond to a contract. Resigned G Landry Shamet to a contract.",False
+2026-07-06T07:00Z,BKN,"Signed C Day'Ron Sharpe, G Keon Ellis and F Josh Minott to contracts.",False
+2026-07-06T07:00Z,MIL,Signed G Kam Jones to a two-way contract.,False
+2026-07-06T07:00Z,MIA,"Re-signed F Andrew Wiggins to a veteran extension. Acquired Fs Giannis Antetokounmpo and Bobby Portis from the Milwaukee Bucks in exchange for Gs Tyler Herro, Jaime Jaquez Jr. and Kasparas Jakucionis, C Kel'el Ware and draft considerations. Signed G Tim Hardaway Jr. to a contract.",True
+2026-07-06T07:00Z,GS,Re-signed C Al Horford to a contract.,False
+2026-07-06T07:00Z,DET,Signed G Ebuka Okorie to a rookie scale contract. Acquired G Isaiah Joe from the Oklahoma City Thunder in exchange for draft considerations.,True
+2026-07-06T07:00Z,BOS,Re-signed G Ron Harper Jr. to a contract. Re-signed C Neemias Queta to a veteran extension. Acquired F Paul George from the Philadelphia 76ers in exchange for draft considerations. Signed C Mitchell Robinson to a contract. Signed G Mike Conley to a contract.,True
+2026-07-06T07:00Z,ATL,Acquired G Aaron Wiggins from the Oklahoma City Thunder in exchange for draft considerations.,True
+2026-07-05T07:00Z,PHI,Signed G Caleb Love to a two-eay contract.,False
+2026-07-05T07:00Z,BOS,Signed F Christopher Cenac Jr. to a rookie scale contract.,False
+2026-07-04T07:00Z,TOR,Signed G Jaden Bradley to a two-way contract.,False
+2026-07-04T07:00Z,PHX,Signed G Pat Spencer to a two-way contract.,False
+2026-07-03T07:00Z,TOR,Re-signed G Alijah Martin to a contract.,False
+2026-07-03T07:00Z,UTAH,Signed G Tamar Bates to a two-way contract.,False
+2026-07-03T07:00Z,OKC,Signed Gs Otega Oweh and Josh Dix to two-way contracts. Re-signed G Brooks Barnhizer to a two-way contract. Signed G Bennett Stirtz and C Aday Mara to rookie scale contracts.,False
+2026-07-03T07:00Z,SA,Signed F Maliq Brown and G Ja'Kobi Gillespie to two-way contracts. Signed C Tarris Reed Jr. and F Jayden Quaintance to rookie scale contracts.,False
+2026-07-03T07:00Z,PHI,Signed G Labaron Philon to a rookie scale contract.,False
+2026-07-03T07:00Z,MIN,Re-signed G Bones Hyland. Signed F Enrique Freeman to a two-way contract.,False
+2026-07-03T07:00Z,MIL,Waived F Pete Nance.,False
+2026-07-03T07:00Z,MIA,Signed Tre Donaldson to a two-way contract.,False
+2026-07-03T07:00Z,DAL,Signed G Sergio De Larrea to a rookie scale contract. Signed F Tobi Lawal to a two-way contract.,False
+2026-07-03T07:00Z,CHI,Signed F Tobe Awaka to a two-way contract.,False
+2026-07-02T07:00Z,TOR,Signed F Allen Graves to a rookie scale contract. Re-signed G Alijah Martin.,False
+2026-07-02T07:00Z,WSH,Signed F Anicet Dybantsa to a rookie scale contract.,False
+2026-07-02T07:00Z,OKC,Waived F Payton Sandfort.,False
+2026-07-02T07:00Z,SAC,Signed F Jonathan Mogbo to a two-way contract. Re-signed G Daeqwon Plowden.,False
+2026-07-02T07:00Z,MIN,Re-signed F Enrique Freeman to a two-way contract.,False
+2026-07-02T07:00Z,MIA,Re-signed F Simone Fontecchio to a contract.,False
+2026-07-02T07:00Z,DET,Signed C Ugonna Onyenso to a two-way contract.,False
+2026-07-02T07:00Z,DAL,Signed F Morez Johnson to a rookie scale contract.,False
+2026-07-02T07:00Z,ATL,Signed G Kingston Flemings to a rookie scale contract.,False
+2026-07-01T07:00Z,WSH,Re-signed F Jamir Watkins to a two-way contract.,False
+2026-07-01T07:00Z,POR,Signed C Branden Carlson to a contract.,False
+2026-07-01T07:00Z,ORL,Signed F Jonathan Isaac and C Nikola Vucevic to contracts. Re-signed G Jevon Carter to a contract.,False
+2026-07-01T07:00Z,MIL,Signed F Bogoljub Markovic to a contract.,False
+2026-07-01T07:00Z,GS,Signed F Yaxel Lendeborg to a rookie scale contract.,False
+2026-07-01T07:00Z,CLE,Signed G Meleek Thomas to a contract. Signed C Ernest Udeh Jr. to a two-way contract.,False
+2026-07-01T07:00Z,ATL,Signed F Zuby Ejiofor to a rookie scale contract. Signed C Henri Veesaar to a contract.,False
+2026-06-30T07:00Z,SAC,Acquired draft consideration from Atlanta Hawks for G Devin Carter.,True
+2026-06-30T07:00Z,POR,Re-signed C Robert Williams III to a veteran extension.,False
+2026-06-30T07:00Z,GS,Re-signed F Kristaps Porzingas to a veteran extension.,False
+2026-06-30T07:00Z,ATL,Acquired G Devin Carter and draft consideration from Sacramento.,True
+2026-06-29T07:00Z,SA,Re-signed F Julian Champagnie to a veteran extension.,False
+2026-06-29T07:00Z,BKN,Signed G Chaney Johnson to a two-way contract.,False
+2026-06-23T07:00Z,POR,Hired Micah Nori as head coach.,False
+2026-05-18T07:00Z,NO,Hired Jamahl Mosley as head coach.,False
+2026-05-07T07:00Z,CHA,Signed head coach Charles Lee to a contract extension.,False
+2026-05-04T07:00Z,ORL,Fired head coach Jamahl Mosley.,False
+2026-05-04T07:00Z,DAL,Hired Masai Ujiri as president and alternate governor.,False
+2026-05-04T07:00Z,CHI,Hired Bryson Graham as executive vice president of basketball operations.,False
+2026-04-21T07:00Z,CHI,Announced the resignation of head coach Billy Donovan.,False
+2026-04-12T07:00Z,BKN,Signed F Trevon Scott to a 10-day contract.,False
+2026-04-12T07:00Z,LAL,Re-signed G Nick Smith Jr. to a contract.,False
+2026-04-11T07:00Z,TOR,Converted the contract of G A.J. Lawson to an NBA contract.,False
+2026-04-11T07:00Z,UTAH,Signed G Hayden Gray to a rest-of-season contract.,False
+2026-04-11T07:00Z,MIA,Re-signed G Jahmir Young to a rest-of-season contract.,False
+2026-04-11T07:00Z,BOS,Signed F Dalano Banton to a rest-of-season contract.,False
+2026-04-10T07:00Z,MEM,Signed G Lucas Williamson to a 10-day contract.,False
+2026-04-10T07:00Z,TOR,Waived G Tyreke Key.,False
+2026-04-10T07:00Z,PHI,Waived G Cameron Payne.,False
+2026-04-10T07:00Z,MIA,Waived G Terry Rozier.,False
+2026-04-10T07:00Z,LAL,Waived G Kobe Bufkin.,False
+2026-04-07T07:00Z,MEM,Signed G Adama Bal to a 10-day contract.,False
+2026-04-07T07:00Z,HOU,Re-signed G JD Davison to a contract.,False
+2026-04-07T07:00Z,DET,Re-signed F Tolu might to a rest-of-season contract. Waived F Bobi Klintman.,False
+2026-04-06T07:00Z,TOR,Signed G Tyreke Key to a rest-of-season contract.,False
+2026-04-06T07:00Z,CHI,Fired executive vice president of basketball operations Arturas Karnisovas and general manager Marc Eversley.,False
+2026-04-06T07:00Z,ATL,Signed C Tony Bradley to a rest-of-season contract.,False
+2026-04-05T07:00Z,GS,Signed C Charles Bassey to a Rest-of-Season contract.,False
+2026-04-04T07:00Z,BKN,Signed G Malachi Smith to a rest-of-season contract.,False
+2026-04-03T07:00Z,MEM,Signed G Dariq Whitehead and F Toby Okani to 10-day contracts.,False
+2026-04-03T07:00Z,UTAH,Signed G Bez Mbeng to a rest-of-season contract.,False
+2026-04-02T07:00Z,BKN,Signed F Trevon Scott to a 10-day contract.,False
+2026-04-01T07:00Z,UTAH,Signed G Kennedy Chandler to a 10-day contract.,False
+2026-03-30T07:00Z,CHI,Waived G Jaden Ivey.,False
+2026-03-26T07:00Z,SAC,Signed G DaQuan Jeffries to a 10-day contract.,False
+2026-03-25T07:00Z,BKN,Signed G Malachi Smith to a 10-day contract.,False
+2026-03-25T07:00Z,GS,Signed C Omer Yurtseven to a 10-day contract.,False
+2026-03-25T07:00Z,BOS,Signed C Charles Bassey to a 10-day contract.,False
+2026-03-23T07:00Z,MEM,Signed F Tyler Burton and G DeJon Jarreau to 10-day contracts.,False
+2026-03-23T07:00Z,TOR,Signed G Markelle Fultz to a 10-day contract.,False
+2026-03-23T07:00Z,UTAH,Signed G Bez Mbeng to a 10-day contract.,False
+2026-03-21T07:00Z,UTAH,Signed G Kennedy Chandler to a 10-day contract.,False
+2026-03-15T07:00Z,SAC,Signed G Killian Hayes to a rest-of-season contract.,False
+2026-03-15T07:00Z,GS,Signed C Omer Yurtseven to a 10-day contract.,False
+2026-03-14T07:00Z,BKN,Signed G Malachi Smith to a 10-day contract.,False
+2026-03-13T07:00Z,MEM,Signed G DeJon Jarreau to a 10-day contract.,False
+2026-03-13T07:00Z,UTAH,Signed G Bez Mbeng to a 10-day contract.,False
+2026-03-12T07:00Z,MEM,Signed F Tyler Burton to a 10-day contract.,False
+2026-03-11T07:00Z,UTAH,Signed F Andersson Garcia to a 10-day contract.,False
+2026-03-05T08:00Z,SAC,Signed G Killian Hayes to a 10-day contract.,False
+2026-03-05T08:00Z,DEN,Signed G Tyus Jones to a rest-of-season contract.,False
+2026-03-04T08:00Z,MEM,Re-signed F Olivier-Maxence Prosper to a rest-of-season contract. Signed G Rayan Rupert to a two-way contract.,False
+2026-03-04T08:00Z,DEN,Waived G Tamar Bates.,False
+2026-03-04T08:00Z,NO,Signed C Josh Oduro to a two-way contract.,False
+2026-03-04T08:00Z,ATL,Signed G Keshon Gilbert to a two-way contract.,False
+2026-03-03T08:00Z,POR,Signed G Chris Youngblood and F Jayson Kent to two-way contracts.,False
+2026-03-03T08:00Z,CLE,Waived G Darius Brown.,False
+2026-03-02T08:00Z,OKC,Signed F Payton Sandfort to a two-way contract.,False
+2026-03-02T08:00Z,POR,Waived G Javonte Cooke.,False
+2026-03-02T08:00Z,PHX,Re-signed G Jamaree Bouyea to a rest-of-season contract. Signed F CJ Huntley to a two-way contract.,False
+2026-03-02T08:00Z,MIN,Signed G Zyon Pullin to a two-way contract.,False
+2026-03-01T08:00Z,MIN,Signed G Zyon Pullin to a Two-Way Contract,False
+2026-03-01T08:00Z,DAL,Placed G Miles Kelly on waivers.,False
+2026-03-01T08:00Z,BOS,Signed G John Tonje to a Two-Way Contract.,False
+2026-02-28T08:00Z,WSH,Signed F Julian Reese to a two-way contract.,False
+2026-02-28T08:00Z,MIN,Waived G Jules Bernard.,False
+2026-02-28T08:00Z,IND,Re-signed G Quenton Jackson to a rest-of-season contract. Signed F Jalen Slawson to a two-way contract.,False
+2026-02-28T08:00Z,GS,Re-signed F Gui Santos to a veteran extension.,False
+2026-02-28T08:00Z,DAL,Waived G Tyus Jones.,False
+2026-02-27T08:00Z,MEM,Waived F Kyle Anderson.,False
+2026-02-27T08:00Z,SA,Signed F Mason Plumlee to a rest-of-season contract.,False
+2026-02-27T08:00Z,BKN,Signed F Grant Nelson to a 10-day contract.,False
+2026-02-26T08:00Z,WSH,Signed F Jamir Watkins to a rest-of-season contract.,False
+2026-02-26T08:00Z,UTAH,Signed C Mo Bamba to a 10-day contract.,False
+2026-02-26T08:00Z,MIL,Signed G Cormac Ryan to a two-way contract.,False
+2026-02-25T08:00Z,MIN,Signed G Jules Bernard to a two-way contract.,False
+2026-02-23T08:00Z,SA,Signed F Emanuel Miller to a two-way contract. Waived G Stanley Umude.,False
+2026-02-23T08:00Z,SAC,Signed G Killian Hayes to a 10-day contract.,False
+2026-02-20T08:00Z,POR,Re-signed G Sidy Cissoko to a rest-of-season contract.,False
+2026-02-20T08:00Z,CLE,Signed G Darius Brown to a two-way contract.,False
+2026-02-20T08:00Z,NO,Re-signed G Bryce McGowens to a rest-of-season contract.,False
+2026-02-19T08:00Z,PHI,Re-signed F Jabari Walker to a rest-of-season contract. Signed F Tyrese Martin to a two-way contract.,False
+2026-02-19T08:00Z,DEN,Converted the contract of F Spencer Jones to an NBA contract. Signed G KJ Simpson to a two-way contract.,False
+2026-02-19T08:00Z,BOS,Signed G John Tonje and F Dalano Banton to 10-day contracts.,False
+2026-02-19T08:00Z,ATL,Converted the contract of G Caleb Houstan to an NBA contract.,False
+2026-02-18T08:00Z,PHX,Signed F Haywood Highsmith to a rest-of-season contract.,False
+2026-02-18T08:00Z,PHI,Signed G Cameron Payne to a rest-of-season contract.,False
+2026-02-18T08:00Z,MIN,Waived G Johnny Juzang.,False
+2026-02-18T08:00Z,MIA,Signed F Myron Gardner to a rest-of-season contract and G Trevor Keels to a two-way contract.,False
+2026-02-18T08:00Z,ATL,Waived G Nikola Djurisic.,False
+2026-02-17T08:00Z,ORL,Waived C Orlando Robinson. Signed G Alex Morales to a two-way contract.,False
+2026-02-17T08:00Z,MIN,Signed G Mike Conley to a rest-of-season contract.,False
+2026-02-17T08:00Z,GS,Signed G Nate Williams to a two-way contract.,False
+2026-02-13T08:00Z,TOR,Waived G Chris Paul.,False
+2026-02-13T08:00Z,NY,Signed F Jeremy Sochan to a rest-of-season contract.,False
+2026-02-13T08:00Z,CLE,Signed F Riley Minix to a two-way contract.,False
+2026-02-11T08:00Z,WSH,Signed G Kadary Richmond to a 10-day contract.,False
+2026-02-11T08:00Z,SA,Waived F Jeremy Sochan.,False
+2026-02-11T08:00Z,CLE,Re-signed F Nae’Qwan Tomlin to a rest-of-season contract.,False
+2026-02-10T08:00Z,PHI,Signed F Dalen Terry to a two-way contract.,False
+2026-02-09T08:00Z,CHA,Signed G Pat Connaughton to a rest-of-season contract. Waived F Malaki Branham.,False
+2026-02-09T08:00Z,MEM,Signed C Lawson Lovering to a 10-day contract.,False
+2026-02-09T08:00Z,DET,Re-signed G Daniss Jenkins to a rest-of-season contract. Waived F Dario Šarić.,False
+2026-02-08T08:00Z,MIL,Signed G Cam Thomas off waivers after getting waived by Brooklyn.,False
+2026-02-07T08:00Z,GS,Converted the contract of G Pat Spencer to an NBA contract.,False
+2026-02-06T08:00Z,CHA,Waived G KJ Simpson. Signed F Tosan Evbuomwan to a two-way contract.,False
+2026-02-06T08:00Z,MEM,Waived G Eric Gordon.,False
+2026-02-06T08:00Z,WSH,Signed G Keshon Gilbert to a 10-day contract.,False
+2026-02-06T08:00Z,OKC,Signed F Buddy Boeheim to a two-way contract. Waived G Chris Youngblood.,False
+2026-02-06T08:00Z,MIL,Waived F Nigel Hayes-Davis.,False
+2026-02-06T08:00Z,NO,Waived F Dalen Terry.,False
+2026-02-05T08:00Z,CHA,Waived Gs Pat Connaughton and Mike Conley. Acquired G Malaki Branham from Washington and sent G Tyus Jones to Dallas as part of a three-team trade. Acquired F Xaiver Tillman from Boston in exchange for cash and draft considerations.,True
+2026-02-05T08:00Z,MEM,Waived F Georges Niang. Acquired G Eric Gordon from Philadelphia in exchange for a second-round pick swap.,True
+2026-02-05T08:00Z,TOR,Acquired G Chris Paul from the L.A. Clippers. Acquired C Trayce Jackson-Davis from Golden State in exchange for a 2026 second-round pick.,True
+2026-02-05T08:00Z,UTAH,Acquired G Lonzo Ball and draft consideration from Cleveland. Acquired F Chris Boucher and draft consideration from Boston. Waived G Lonzo Ball and F Chris Boucher.,True
+2026-02-05T08:00Z,OKC,Waived F Mason Plumlee.,False
+2026-02-05T08:00Z,PHI,Signed C Charles Bassey and F Patrick Baldwin Jr. to 10-day contracts.,False
+2026-02-05T08:00Z,NY,Acquired G Jose Alvarado from New Orleans in exchange for F Dalen Terry and draft considerations.,True
+2026-02-05T08:00Z,BKN,Acquired G Ochai Agbaji and draft consideration from Toronto. Waived F Haywood Highsmith. Acquired F Hunter Tyson from Denver and F Josh Minott from Boston in exchange for draft considerations to both teams.,True
+2026-02-05T08:00Z,MIN,"Acquired G Ayo Dosunmu and F Julian Phillips from Chicago in exchange for G Rob Dillingham, F Leonard Miller and four second-round picks.",True
+2026-02-05T08:00Z,MIL,Acquired F Ousmane Dieng from Chicago and F Nigel Hayes-Davis from Phoenix in exchange for Gs Cole Anthony and Amir Coffey from Phoenix.,True
+2026-02-05T08:00Z,LAL,Acquired G Luke Kennard from Atlanta in exchange for G Gabe Vincent and a 2032 second-round pick.,True
+2026-02-05T08:00Z,IND,"Acquired C Ivica Zubac and F Kobe Brown from the L.A. Clippers in exchange for G Bennedict Mathurin, F Isaiah Jackson a 2026 first-round pick, a 2029 first-round pick and a 2028 second-round pick.",True
+2026-02-05T08:00Z,GS,Acquired a 2026 second-round pick from Toronto Raptors for C Trayce Jackson-Davis.,True
+2026-02-05T08:00Z,DAL,"Acquired G AJ Johnson, Fs Khris Middleton and Marvin Bagley III, and draft considerations from Washington in exchange Gs Jaden Hardy, Dante Exum and D'Angelo Russel and F Anthony Davis in a three team trade.",True
+2026-02-05T08:00Z,CHI,"Acquired G Rob Dillingham, F Leonard Miller and four second-round picks from Minnesota Timberwolves for G Ayo Dosunmu and F Julian Phillips.",True
+2026-02-05T08:00Z,NO,Acquired F Dalen Terry and draft considerations from New York Knicks for G Jose Alvarado.,True
+2026-02-05T08:00Z,BOS,Acquired C Nikola Vucevic and draft consideration from Chicago in exchange for G Anfernee Simons and draft consideration. Signed F Amari Williams to a rest-of-season contract.,True
+2026-02-05T08:00Z,ATL,Acquired G Gabe Vincent and a 2032 second-round pick from Los Angeles Lakers for G Luke Kennard.,True
+2026-02-04T08:00Z,CHA,"Acquired F Ousmane Dieng and a second-round draft pick from Oklahoma City in exchange for C Mason Plumlee. Acquired Gs Mike Conley and Coby White from Chicago in exchange for F Ousmane Dieng, G Collin Sexton and three second-round picks.",True
+2026-02-04T08:00Z,OKC,Acquired G Jaren McCain from Philadelphia in exchange for a 2026 first-round pick and three second round picks.,True
+2026-02-04T08:00Z,PHI,Acquired a 2026 first-round pick and three second round picks from Oklahoma City Thunder for G Jaren McCain.,True
+2026-02-04T08:00Z,CLE,Acquired G James Harden from the Los Angeles Clippers in exchange for G Darius Garland and draft considerations.,True
+2026-02-04T08:00Z,CHI,"Acquired F Ousmane Dieng, G Collin Sexton and three second-round picks from Charlotte Hornets for Gs Mike Conley and Coby White.",True
+2026-02-03T08:00Z,MEM,"Acquired G Walter Clayton Jr., Fs Taylor Hendricks, Georges Niang and Kyle Anderson and draft considerations from Utah in exchange for Gs Vince Williams Jr. and John Konchar, C Jock Landale and F Jaren Jackson Jr.",True
+2026-02-03T08:00Z,DET,Acquired G Kevin Huerter and F Dario Saric from Chicago and draft consideration from Minnesota in a three-team trade.,True
+2026-02-03T08:00Z,CHI,Acquired Minnesota G Mike Conley Jr. and Detroit G Jaden Ivey in a three-team trade.,True
+2026-02-01T08:00Z,SAC,Acquired F De’Andre Hunter from Cleveland and sent Gs Keon Ellis and Dennis Schroder to Cleveland and F Dario Saric and draft consideration to Chicago in a three-team trade.,True
+2026-02-01T08:00Z,CLE,Acquired Gs Keon Ellis and Dennis Schroder from Sacramento and sent F De’Andre Hunter to Sacramento in a three-team trade. Waived G Luke Travers.,True
+2026-02-01T08:00Z,CHI,Acquired F Dario Saric and draft consideration from Sacramento and draft consideration from Cleveland in a three-team trade. Waived G Jevon Carter.,True
+2026-02-01T08:00Z,ATL,Acquired C Duop Reath from Portland and 2nd round picks in 2027 and 2030.,True
+2026-01-28T08:00Z,CLE,Signed F Tristan Enaruna to a two-way contract.,False
+2026-01-27T08:00Z,WSH,Signed F Skal Labissiere to a 10-day contract.,False
+2026-01-27T08:00Z,CLE,Waived F Chris Livingston.,False
+2026-01-26T08:00Z,PHI,Signed C Charles Bassey to a 10-day contract.,False
+2026-01-16T08:00Z,ATL,Signed C Christian Koloko to a two-way contract.,False
+2026-01-15T08:00Z,DAL,Signed F Jeremiah Robinson-Earl to a 10-day contract.,False
+2026-01-13T08:00Z,LAL,Signed G Kobe Bufkin to a 10-day contract.,False
+2026-01-09T08:00Z,WSH,Acquired G Trae Young from the Atlanta Hawks in exchange for G CJ McCollum and F Corey Kispert.,True
+2026-01-09T08:00Z,ATL,Acquired G CJ McCollum and F Corey Kispert from Washington Wizards for G Trae Young.,True
+2026-01-08T08:00Z,IND,Signed C Tony Bradley to a 10-day contract.,False
+2026-01-07T08:00Z,NY,Waived F Tosan Evbuomwan.,False
+2026-01-07T08:00Z,MIL,Waived G Mark Sears.,False
+2026-01-07T08:00Z,ATL,Waived C Malik Williams.,False
+2026-01-05T08:00Z,IND,Waived C Tony Bradley.,False
+2026-01-03T08:00Z,HOU,Signed G Tristen Newton to a two-way contract. Waived F Tyler Smith.,False
+2026-01-02T08:00Z,MEM,Signed C Christian Koloko to a 10-day contract.,False

@@ -54,3 +54,9 @@
 - ESPN's feed carries **only DraftKings** (checked 2026-12-24: core odds lists provider 100 only). So every price we show is a DraftKings price: label it "DraftKings" and tell the user to confirm the bet365 price before betting. Never present a DraftKings price as a bet365 price.
 - DECIDED 2026-12-24: the user chose to use the free DraftKings prices (ESPN) as the stand-in for bet365 rather than pay for a bet365 feed. Keep every price labeled "DraftKings" and remind the user to confirm the bet365 number.
 - A dormant fetcher exists for later: `scripts/fetch_bet365_nhl.py` (SportsGameOdds, `X-Api-Key` header injected by the network proxy). The Odds API has no NHL bet365 (AU AFL/NRL only). SportsGameOdds names bet365 only on Pro ($299/mo) and above; its free tier has no bet365. Do not set it up unless the user asks. Never scrape bet365 or get around its bot protection.
+
+## MANDATE (ZERO DEVIATION): the NBA lake (set 2026-12-24)
+- Every NBA update runs `python scripts/build_nba_lake.py` with no arguments: a COMPLETE rebuild from ESPN of teams, standings, rosters, injuries, transactions (trades flagged), mid-season team changes, every game with DraftKings odds and prices, every box score with starter flags, each team's last starting five, and every DraftKings prop with real prices. "Today" is the America/Chicago date. See `docs/NBA-LAKE.md`.
+- Before any NBA pick: the lake must be rebuilt the same day; check each player against `rosters.csv` (current team), `injuries.csv` (Out / Day-To-Day) and `lineups.csv` (starter last game). ESPN has no projected lineups: say so and confirm starters near tip-off. Apply docs/SCOUTING-CHECKLIST.md (no traded, injured or stale players).
+- Prices are DraftKings (ESPN). Label them "DraftKings"; the user bets bet365 first.
+- NHL is PAUSED (2026-12-24, user's request): the 2 AM NHL task and the Dec 26 noon board run are disabled. Resume only when the user says.

@@ -1,0 +1,31 @@
+team_id,abbr,name,conference
+1,ATL,Atlanta Hawks,East
+2,BOS,Boston Celtics,East
+17,BKN,Brooklyn Nets,East
+30,CHA,Charlotte Hornets,East
+4,CHI,Chicago Bulls,East
+5,CLE,Cleveland Cavaliers,East
+6,DAL,Dallas Mavericks,West
+7,DEN,Denver Nuggets,West
+8,DET,Detroit Pistons,East
+9,GS,Golden State Warriors,West
+10,HOU,Houston Rockets,West
+11,IND,Indiana Pacers,East
+12,LAC,LA Clippers,West
+13,LAL,Los Angeles Lakers,West
+29,MEM,Memphis Grizzlies,West
+14,MIA,Miami Heat,East
+15,MIL,Milwaukee Bucks,East
+16,MIN,Minnesota Timberwolves,West
+3,NO,New Orleans Pelicans,West
+18,NY,New York Knicks,East
+25,OKC,Oklahoma City Thunder,West
+19,ORL,Orlando Magic,East
+20,PHI,Philadelphia 76ers,East
+21,PHX,Phoenix Suns,West
+22,POR,Portland Trail Blazers,West
+23,SAC,Sacramento Kings,West
+24,SA,San Antonio Spurs,West
+28,TOR,Toronto Raptors,East
+26,UTAH,Utah Jazz,West
+27,WSH,Washington Wizards,East
