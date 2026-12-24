@@ -14,6 +14,8 @@ lake/gold/*
 !lake/gold/nba/
 !lake/gold/nba/*.csv
 !lake/gold/nba/*.csv.gz
+!lake/gold/crazy_horse/
+!lake/gold/crazy_horse/*.json
 lake/gold/nfl/player_photos/*.png
 __pycache__/
 .venv/
