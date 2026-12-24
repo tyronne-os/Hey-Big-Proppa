@@ -52,4 +52,5 @@
 ## STANDING NOTE: the user's sportsbooks (set 2026-12-24)
 - The user bets on **bet365 first, sometimes DraftKings. No FanDuel.** Build tickets for bet365 first.
 - ESPN's feed carries **only DraftKings** (checked 2026-12-24: core odds lists provider 100 only). So every price we show is a DraftKings price: label it "DraftKings" and tell the user to confirm the bet365 price before betting. Never present a DraftKings price as a bet365 price.
-- A real bet365 feed would need a licensed odds API with a key (e.g. The Odds API) added via the environment allowlist and request_credential, only if the user asks. Never scrape bet365 or get around its bot protection.
+- DECIDED 2026-12-24: the user chose to use the free DraftKings prices (ESPN) as the stand-in for bet365 rather than pay for a bet365 feed. Keep every price labeled "DraftKings" and remind the user to confirm the bet365 number.
+- A dormant fetcher exists for later: `scripts/fetch_bet365_nhl.py` (SportsGameOdds, `X-Api-Key` header injected by the network proxy). The Odds API has no NHL bet365 (AU AFL/NRL only). SportsGameOdds names bet365 only on Pro ($299/mo) and above; its free tier has no bet365. Do not set it up unless the user asks. Never scrape bet365 or get around its bot protection.
