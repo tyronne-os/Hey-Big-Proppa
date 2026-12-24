@@ -186,5 +186,6 @@
  "payout": 6026.00087502141,
  "boosted_payout": 7830.801137527834,
  "hit_prob": 0.0011882691062076213,
- "summary": "0/10 won, ALIVE"
+ "summary": "0/10 won, ALIVE",
+ "status": "SUPERSEDED by CH-2026-12-24-v5"
 }

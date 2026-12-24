@@ -1,6 +1,6 @@
 """
 Track a cross-sport crazy-horse ticket leg by leg from ESPN final scores.
-  python scripts/track_crazy_horse.py [lake/gold/crazy_horse/CH-2026-12-24-v4.json]
+  python scripts/track_crazy_horse.py [lake/gold/crazy_horse/CH-2026-12-24-v5.json]
 Team legs win when (team score - opponent score) > need_margin_over; player legs (kind "player_stat") win when
 the box-score stat is over the line; "anytime_td" legs on any rushing/receiving/return TD; "combo" legs when every part wins.
 CHECK means the player is not in the box score (possible void):
@@ -18,17 +18,17 @@ def player_stat(s, leg):
     """A player's stat from the ESPN box score, e.g. receiving/receptions. None if he has no line in the box."""
     for tp in (s.get("boxscore") or {}).get("players", []):
         for blk in tp.get("statistics", []):
-            if blk.get("name") != leg["stat_category"]: continue
+            if leg.get("stat_category") and blk.get("name") != leg["stat_category"]: continue   # NBA box scores have one unnamed block
             keys = blk.get("keys") or []
             for a in blk.get("athletes", []):
-                if a["athlete"]["displayName"] == leg["player"] and leg["stat_key"] in keys:
+                if a["athlete"]["displayName"] == leg["player"] and leg["stat_key"] in keys and a.get("stats"):
                     return float(a["stats"][keys.index(leg["stat_key"])])
     return None
 
 
 def in_box(s, player):
     """True if the player appears anywhere in the box score (else he likely did not play and the book voids the leg)."""
-    return any(a["athlete"]["displayName"] == player for tp in (s.get("boxscore") or {}).get("players", [])
+    return any(a["athlete"]["displayName"] == player and a.get("stats") and not a.get("didNotPlay") for tp in (s.get("boxscore") or {}).get("players", [])
                for blk in tp.get("statistics", []) for a in blk.get("athletes", []))
 
 
@@ -89,4 +89,4 @@ def main(path):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else "lake/gold/crazy_horse/CH-2026-12-24-v4.json")
+    main(sys.argv[1] if len(sys.argv) > 1 else "lake/gold/crazy_horse/CH-2026-12-24-v5.json")
