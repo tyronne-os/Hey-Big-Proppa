@@ -60,3 +60,9 @@
 - Before any NBA pick: the lake must be rebuilt the same day; check each player against `rosters.csv` (current team), `injuries.csv` (Out / Day-To-Day) and `lineups.csv` (starter last game). ESPN has no projected lineups: say so and confirm starters near tip-off. Apply docs/SCOUTING-CHECKLIST.md (no traded, injured or stale players).
 - Prices are DraftKings (ESPN). Label them "DraftKings"; the user bets bet365 first.
 - NHL is PAUSED (2026-12-24, user's request): the 2 AM NHL task and the Dec 26 noon board run are disabled. Resume only when the user says.
+
+## MANDATE (ALL SPORTS): winners only (set 2026-12-25)
+- Never bet ON a team with a losing record, or on an offensive prop of a player from one. Losing = fewer wins than losses (NHL: losses include OT/SO, same definition as the board). Exactly .500 is allowed but must be flagged.
+- Prefer division leaders first, then teams in the playoff hunt. Check records on the day, before building any ticket, and show each team's record.
+- Every leg must be backed by data shown to the user: season hit rate, last-8 hit rate and the opponent's defense. When the user asks for a report, explain every leg (1,500 words minimum).
+- This rule decides who we pick; it is not proof of value. Winning teams' prices already include their record, so keep showing the hit chance and flag thin prices.
