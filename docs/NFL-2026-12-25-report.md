@@ -22,6 +22,41 @@ Building this report meant checking full-season numbers, not just the last eight
 
 If you want to trim any ticket, cut from the weak list first.
 
+## Kickoff times (Central)
+
+| Game | Kickoff | Line | Total |
+|---|---|---|---|
+| Green Bay at Chicago | **12:00 PM CT** | Chicago -3.5 | 47.5 |
+| Buffalo at Denver | **3:30 PM CT** | Buffalo -3 | 53.5 |
+| LA Rams at Seattle | **7:15 PM CT** | Seattle -3.5 | 38.5 |
+
+## Touchdown profiles: how, when and with whom each team scores
+
+Built from ESPN's scoring log for all 14 games of each team. The full log is in `lake/gold/nfl/td_log_2026.csv`.
+
+| Team | TDs | Q1 | Q2 | Q3 | Q4 | Pass / rush | TDs allowed (Q1-Q4) |
+|---|---|---|---|---|---|---|---|
+| Buffalo | 49 | 7 | 15 | 10 | **17** | 24 / 25 | 34 (8, 9, 5, 12) |
+| Chicago | 45 | **13** | 10 | 12 | 10 | 20 / 24 | 33 (4, 12, 7, 10) |
+| Green Bay | 39 | 9 | **14** | 10 | 6 | 29 / 10 | 38 (5, 12, 9, 12) |
+| LA Rams | 38 | 3 | **14** | 10 | 11 | 22 / 16 | 24 (1, 9, 5, 9) |
+| Seattle | 38 | 7 | **12** | 9 | 10 | 26 / 12 | 25 (6, 8, 5, 6) |
+| Denver | 37 | 4 | 10 | 8 | **15** | 19 / 16 | 31 (5, 8, 9, 9) |
+
+**Green Bay scores through the air and early.** Watson has 11 touchdowns and Golden has 8, which is half the team's total. Green Bay fades late, with only 6 touchdowns in fourth quarters. Watson scored twice in the first Chicago game, from 42 and 53 yards.
+
+**Chicago runs it in and starts fast.** Swift has 13 touchdowns, 11 of them from five yards or closer, and Kyle Monangai has 7 more. Chicago's 13 first-quarter touchdowns are the most of any team today. Green Bay has allowed 16 rushing touchdowns, the most of the six.
+
+**Buffalo has two finishers and closes games.** Cook has scored in 12 of 14 games. Josh Allen has 12 rushing touchdowns, and 11 of them came from one or two yards out. That is a real risk to "Allen 2+ touchdown passes," because he often runs it in himself. Buffalo's 17 fourth-quarter touchdowns lead the group.
+
+**Denver is a fourth-quarter team.** It has 15 fourth-quarter touchdowns against 4 in the first. Jonah Coleman has 9, six of them in the fourth, and he has scored in four of his last five games. Pat Bryant has scored in each of the last three.
+
+**The Rams grind it in after a slow start.** They have only 3 first-quarter touchdowns. Corum and Kyren Williams have combined for 17, mostly from close range, and Nacua and Adams, who had 9 between them, are both out. That should send even more scoring chances to the two backs.
+
+**Seattle goes through one man.** Smith-Njigba has 15 touchdowns, 40% of the team's total, and has scored in 10 of 14 games. Cooper Kupp has scored in four of his last five.
+
+**What the clock tells us.** Buffalo at Denver points to a heavy fourth quarter, because those two teams have combined for 32 touchdowns there. Rams at Seattle points to a slow first quarter: the Rams have scored 3 first-quarter touchdowns and allowed 1 all season.
+
 ## Game 1: Green Bay at Chicago, noon CT
 
 DraftKings has Chicago -3.5 with a total of 47.5. Chicago is 6-1 at home and Green Bay is 4-3 on the road. Green Bay needs this one more, because a loss drops it to 8-7 and damages its wild card position. Chicago needs it to keep pace with Detroit.
@@ -112,3 +147,12 @@ I also checked your 10-leg crazy horse (v5) against it:
 | Carolina, Minnesota, Washington, Vegas, Denver, Jacksonville, Detroit | Winning | Pass |
 
 If that ticket is already placed, those two legs stay as they are. On the next one, they would not be picked.
+
+## Touchdown tickets (anytime scorer, prices estimated)
+
+| Ticket | Kickoff | Legs (games with a touchdown) |
+|---|---|---|
+| Green Bay at Chicago | 12:00 PM CT | Swift (8 of 13), Watson (9 of 14) |
+| Buffalo at Denver | 3:30 PM CT | Cook (12 of 14), Coleman (7 of 10) |
+| LA Rams at Seattle | 7:15 PM CT | Smith-Njigba (10 of 14), Corum (8 of 14) |
+| All day | before 12:00 PM CT | All six players |

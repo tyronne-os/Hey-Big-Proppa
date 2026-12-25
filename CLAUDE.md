@@ -66,3 +66,7 @@
 - Prefer division leaders first, then teams in the playoff hunt. Check records on the day, before building any ticket, and show each team's record.
 - Every leg must be backed by data shown to the user: season hit rate, last-8 hit rate and the opponent's defense. When the user asks for a report, explain every leg (1,500 words minimum).
 - This rule decides who we pick; it is not proof of value. Winning teams' prices already include their record, so keep showing the hit chance and flag thin prices.
+
+## MANDATE: Central times and touchdown logs (set 2026-12-25)
+- Every ticket, board and report shows each game's start time in Central Time.
+- Every NFL deep dive runs `python scripts/nfl_td_log.py <ESPN abbreviations>` for the teams playing and reports how, when (quarter) and through whom each team scores and what it allows. Output: `lake/gold/nfl/td_log_2026.csv`.
