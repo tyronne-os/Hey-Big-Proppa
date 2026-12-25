@@ -30,6 +30,9 @@ def main(teams):
             if (p.get("scoringType") or {}).get("name") != "touchdown": continue
             t = p["team"]["abbreviation"]; who, y, k, qb = parse(p["text"])
             rows.append(dict(week=w, game_id=i, team=t, opp=[a for a in ab if a != t][0], quarter=p["period"]["number"], clock=p["clock"]["displayValue"], scorer=who, yards=y, type=k, passer=qb, text=p["text"]))
+    if OUT.exists():   # keep other teams' games, so a run for two teams never wipes the rest of the file
+        with OUT.open(newline="") as f:
+            rows += [{**r, "week": int(r["week"]), "quarter": int(r["quarter"]), "yards": int(r["yards"]) if r["yards"] else ""} for r in csv.DictReader(f) if r["game_id"] not in ev]
     rows.sort(key=lambda r: (r["week"], r["game_id"], r["quarter"]))
     with OUT.open("w", newline="") as f: w = csv.DictWriter(f, rows[0].keys()); w.writeheader(); w.writerows(rows)
     for t in teams:
