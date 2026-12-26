@@ -22,8 +22,8 @@
    "player": "Karl-Anthony Towns",
    "stat_key": "rebounds",
    "line": 9.5,
-   "status": "LIVE",
-   "detail": "Karl-Anthony Towns rebounds 2 (needs over 9.5)"
+   "status": "WIN",
+   "detail": "Karl-Anthony Towns rebounds 11 (needs over 9.5)"
   },
   {
    "league": "NFL",
@@ -43,8 +43,8 @@
    "stat_category": "receiving",
    "stat_key": "receptions",
    "line": 3.5,
-   "status": "PENDING",
-   "detail": "12/25 - 4:30 PM EST"
+   "status": "WIN",
+   "detail": "RJ Harvey receptions 5 (needs over 3.5)"
   },
   {
    "league": "NHL",
@@ -189,5 +189,5 @@
  "payout": 3308.610907364998,
  "boosted_payout": 4298.194179574498,
  "hit_prob": 0.002228656311686743,
- "summary": "0/10 won, ALIVE"
+ "summary": "2/10 won, ALIVE"
 }
